@@ -29,7 +29,7 @@ The `src.routing` package provides a strictly decoupled, provider-independent ro
 | **Mapbox Directions** | Proprietary | Paid tier ($0.50/1k) | 300 req/min | None | No (Vendor lock-in) |
 | **Google Maps Directions** | Proprietary ToS §3.2.4 | Paid ($5.00/1k) | Quota-based | Strict prohibition on imagery extraction | No (Prohibits caching/storage) |
 
-**Decision:** OSRM selected for live routing queries; `MockRoutingAdapter` selected for 100% reproducible, offline unit tests.
+**Decision:** `multi` (OSRM + Valhalla) is the configured live routing provider; `MockRoutingAdapter` is used only for reproducible offline unit tests. Provider failures are disclosed as limitations; synthetic routes are never substituted (Rule 10).
 
 ---
 

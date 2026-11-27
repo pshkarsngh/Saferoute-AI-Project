@@ -24,4 +24,4 @@ The module exposes the following core functions:
    - *Rationale:* Per Rule 1 and Rule 19, source datasets and images must never be overwritten or mutated. All transformations and visualisations operate strictly on array copies.
 
 ## 4. Configuration
-Parameters are loaded dynamically from [`config/preprocessing.yaml`](file:///d:/New%20folder%20(3)/config/preprocessing.yaml).
+Parameters are loaded dynamically from [`config/preprocessing.yaml`](../../config/preprocessing.yaml).

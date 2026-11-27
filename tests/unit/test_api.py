@@ -221,6 +221,13 @@ class FailingRoutingProvider:
             error_message="Timed out.")
 
 
+class FailingGeocoder:
+    provider_name = "failing"
+
+    def geocode(self, query, limit=5):
+        raise RuntimeError("geocoder upstream unavailable")
+
+
 class TestApiNegativeAndHttp(unittest.TestCase):
     def setUp(self):
         from pathlib import Path
@@ -243,6 +250,15 @@ class TestApiNegativeAndHttp(unittest.TestCase):
         self.assertEqual(code, 200)
         self.assertEqual(rec["status"], "failed")
         self.assertEqual(rec["routes"], [])
+
+    def test_geocode_provider_failure_is_502_not_generic_500(self):
+        """A geocoder exception must be disclosed, never wrapped as a 500."""
+        pipeline = SafetyAnalysisPipeline(detector=FakeDetector())
+        api = SafeRouteAPI(pipeline=pipeline, store=self.store, geocoder=FailingGeocoder())
+        code, obj = api.geocode({"query": "nowhere"})
+        self.assertEqual(code, 502)
+        self.assertEqual(obj["error"]["code"], "geocoding_failed")
+        self.assertIn("geocoder upstream unavailable", obj["error"]["detail"])
 
     def test_explanation_fallback_when_llm_disabled(self):
         api = self._api(imagery_adapter=AllMissingImageryProvider())

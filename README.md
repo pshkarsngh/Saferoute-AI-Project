@@ -36,7 +36,7 @@ Then open <http://127.0.0.1:8000/>. Type a place name, click **Analyze safety**.
 | Concern | Default | Key needed |
 |---|---|---|
 | Geocoding | Nominatim (OpenStreetMap) | no |
-| Routing | OSRM (OpenStreetMap) | no |
+| Routing | OSRM + Valhalla (multi-provider) | no |
 | Facilities | Overpass (OpenStreetMap) | no |
 | Street imagery | Mapillary (CC-BY-SA 4.0) | **`MAPILLARY_ACCESS_TOKEN`** |
 | Explanation | local Ollama | Ollama installed |

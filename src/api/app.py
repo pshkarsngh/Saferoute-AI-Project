@@ -326,7 +326,14 @@ class SafeRouteAPI:
         except (TypeError, ValueError):
             limit = 5
         limit = max(1, min(10, limit))
-        result = self.geocoder.geocode(str(query), limit=limit)
+        try:
+            result = self.geocoder.geocode(str(query), limit=limit)
+        except Exception as exc:  # noqa: BLE001 - a provider failure is reported, never hidden
+            return 502, _error(
+                "geocoding_failed",
+                "Geocoding provider failed; no coordinates were inferred.",
+                str(exc)[:500],
+            )
         code = 200 if result.status.value in ("ok", "no_results") else 502
         return code, result.to_dict()
 

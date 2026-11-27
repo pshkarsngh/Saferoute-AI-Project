@@ -21,17 +21,22 @@ runs with zero new dependencies and the schema mirrors TRD §12.
 
 | Method | Path | Purpose |
 |---|---|---|
-| GET | `/api/health` | Service health + model version + config hash |
+| GET | `/api/health` | Service health + model identity + provider capabilities |
+| GET | `/api/config` | Non-secret effective settings + model status |
+| GET | `/runtime-config.js` | Same-origin browser API base + model status |
+| POST | `/api/geocode` | Place name → candidate coordinates (live or mock provider) |
 | POST | `/api/routes` | Resolve available routes (Rule 10) |
 | POST | `/api/analyze` | Run the full safety analysis |
 | GET | `/api/analyze/{id}` | Full analysis record |
 | GET | `/api/analysis/{id}/hazards` | Hazard detections |
 | GET | `/api/analysis/{id}/comparison` | Route comparison + recommendation |
 | GET | `/api/analysis/{id}/explanation` | Grounded explanation |
+| POST | `/api/facilities` | Nearby facilities (context only, never scored) |
 
 ### Request bodies
 
-Coordinates must be supplied (no geocoding provider is configured):
+Coordinates may be supplied directly, or a place name can be resolved by the
+configured geocoder (`destination_query` / `origin_query`, or `POST /api/geocode`):
 
 ```json
 { "origin": {"latitude": 12.9716, "longitude": 77.5946},
@@ -81,5 +86,5 @@ SQLite at `data/saferoute.db` (configurable). Tables mirror TRD §12: `model_ver
 ## 7. Limitations
 
 - stdlib HTTP server is single-purpose/demo-grade (no async, no auth).
-- Geocoding (string destination → coordinates) is not implemented; coordinates required.
+- Geocoding uses live Nominatim by default; offline mock is available for tests. Coordinates remain available as an explicit fallback.
 - SQLite chosen over MySQL for zero-install operation; schema is portable to MySQL.

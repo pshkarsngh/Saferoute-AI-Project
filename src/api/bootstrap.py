@@ -2,7 +2,7 @@
 
 Constructs the live, real-world pipeline from :class:`Settings`:
 
-    routing  -> OSRM (keyless OSM)      [mock fallback only if OSRM unavailable]
+    routing  -> OSRM + Valhalla (multi) [provider failures disclosed as limitations]
     imagery  -> Mapillary (token)       [local archive fallback, disclosed]
     facilities -> Overpass (keyless OSM)
     llm      -> local Ollama            [deterministic fallback if unreachable]

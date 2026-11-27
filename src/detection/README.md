@@ -1,15 +1,15 @@
 # SafeRoute AI — Detection Pipeline (`src.detection`)
 
-> **Module Version:** `detect-v1`  
-> **Model Identifier:** `saferoute-yolo11-v1`  
-> **Phase ID:** PHASE_10  
+> **Module Version:** `detect-v2`  
+> **Configured Model Identifier:** `saferoute-yolo11-v2` (currently a P0 smoke substitute — `detection_validated=false`)  
+> **Phase IDs:** PHASE_10, PHASE_24G, PHASE_44  
 > **Governing rules:** [`../../master_rules.md`](../../master_rules.md) (Rules 1, 5, 6, 7, 9, 12, 14, 16, 20), TRD §7, ARCHITECTURE §4, §5.7, §6.
 
 ---
 
 ## 1. Overview
 
-The `src.detection` package implements the production hazard detection pipeline for SafeRoute AI. It loads the approved YOLO11n checkpoint (`models/training/saferoute-yolo11-v1/weights/best.pt`), utilizes the versioned OpenCV preprocessing pipeline (`src.preprocessing.pipeline`, `preprocess-v1`), and emits structured detection records.
+The `src.detection` package implements the hazard detection pipeline for SafeRoute AI. It loads the configured YOLO11 checkpoint from `config/detection.yaml` (currently `models/training/saferoute-yolo11-v2/weights/best.pt`, which holds a disclosed P0 smoke substitute), uses the versioned OpenCV preprocessing pipeline (`src.preprocessing.pipeline`, `preprocess-v1`), and emits structured detection records. Checkpoint identity is resolved by `src.detection.model_identity`; an unvalidated model never enables a safety recommendation.
 
 ### Core Invariants:
 1. **Never computes safety scores:** Detection produces raw bounding boxes and classification probabilities only. Safety scoring is exclusively owned by the deterministic risk engine in Phase 12 (Rule 7, Rule 12).
@@ -24,7 +24,7 @@ The `src.detection` package implements the production hazard detection pipeline 
 ### `DetectionRecord` Schema
 | Field | Type | Description |
 |---|---|---|
-| `model_version` | `str` | Approved model identifier (`saferoute-yolo11-v1`) |
+| `model_version` | `str` | Configured model identity (declared `saferoute-yolo11-v2`; resolved status may be `SMOKE_SUBSTITUTE`) |
 | `image_id` | `Optional[str]` | Unique image identifier |
 | `route_id` | `Optional[str]` | Associated route ID (for multi-route comparison) |
 | `segment_id` | `Optional[str]` | Route segment ID |

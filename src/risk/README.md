@@ -2,7 +2,7 @@
 
 > **Policy Version:** `severity-v1`  
 > **Engine Version:** `risk-v1`  
-> **Model Identifier:** `saferoute-yolo11-v1`  
+> **Configured Detector:** `saferoute-yolo11-v2` (currently a P0 smoke substitute; unvalidated — Rule 7 scoring is unaffected)  
 > **Phase IDs:** PHASE_11, PHASE_12  
 > **Governing documents:** [`../../master_rules.md`](../../master_rules.md) (Rules 5, 7, 9, 11, 12, 14, 17), TRD §8-§9, ARCHITECTURE §7.
 
