@@ -134,6 +134,7 @@ class HazardDetector:
 
         # Load YOLO model
         self.model = None
+        self.warmup_ms = None
         self._load_model()
 
     def _verify_workspace_path(self, path: Path, label: str):
@@ -175,6 +176,28 @@ class HazardDetector:
             self.model = YOLO(str(self.checkpoint_path))
         except Exception as e:
             raise RuntimeError(f"Failed to load checkpoint '{self.checkpoint_path}': {e}") from e
+
+    def warmup(self) -> float:
+        """Prime CUDA/OpenCV inference kernels once; return the real elapsed ms.
+
+        This does not change any detection result or threshold. It moves the
+        one-time CUDA/TensorRT-style initialisation cost out of the first user
+        request so ``/api/analyze`` timings describe analysis, not process boot.
+        """
+        started = time.perf_counter()
+        dummy = np.zeros((self.imgsz, self.imgsz, 3), dtype=np.uint8)
+        self.model.predict(
+            source=dummy,
+            conf=self.conf_threshold,
+            iou=self.iou_threshold,
+            imgsz=self.imgsz,
+            max_det=self.max_det,
+            augment=self.augment,
+            device=self.device,
+            verbose=False,
+        )
+        self.warmup_ms = round((time.perf_counter() - started) * 1000.0, 1)
+        return self.warmup_ms
 
     def detect(
         self,

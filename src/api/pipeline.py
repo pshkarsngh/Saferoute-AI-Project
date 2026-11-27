@@ -227,6 +227,20 @@ class SafetyAnalysisPipeline:
             self._detector = HazardDetector()
         return self._detector
 
+    def warmup_detector(self) -> Optional[float]:
+        """Prime the real detector once at startup; never fabricate a timing.
+
+        Injected detectors (unit tests) are left untouched. A warmup failure is
+        surfaced to the caller so startup evidence stays truthful.
+        """
+        if not self._production_detector:
+            return None
+        detector = self._get_detector()
+        warmup = getattr(detector, "warmup", None)
+        if not callable(warmup):
+            return None
+        return float(warmup())
+
     def resolve_routes(self, origin: Coordinate, destination: Coordinate) -> Dict[str, Any]:
         resp = self.routing.get_routes(RouteRequest(origin=origin, destination=destination))
         return resp.to_dict()

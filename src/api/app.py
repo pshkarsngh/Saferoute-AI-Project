@@ -146,6 +146,7 @@ class SafeRouteAPI:
         # so reporting only the setting would misstate the live endpoint.
         self.effective_host: Optional[str] = None
         self.effective_port: Optional[int] = None
+        self.detector_warmup_ms: Optional[float] = None
         # PHASE_47: persist the resolved checkpoint identity so every stored
         # analysis can be joined back to the artifact (hash/status/path) that
         # produced it. This is provenance only and never changes a score.
@@ -162,6 +163,7 @@ class SafeRouteAPI:
             "model_version": self.pipeline.model_version,
             "model_status": self.pipeline.model_status,
             "detection_validated": self.pipeline.detection_validated,
+            "detector_warmup_ms": getattr(self, "detector_warmup_ms", None),
             "model_identity": identity.to_dict(),
             "config_hash": self.pipeline.config_hash,
             "effective_bind": {
@@ -192,6 +194,7 @@ class SafeRouteAPI:
             "model_version": self.pipeline.model_version,
             "model_status": self.pipeline.model_status,
             "detection_validated": self.pipeline.detection_validated,
+            "detector_warmup_ms": getattr(self, "detector_warmup_ms", None),
             "model_identity": identity.to_dict(),
             # Configured defaults (may be overridden by the launcher).
             "settings": self.settings.to_safe_dict(),
@@ -673,7 +676,19 @@ class _Handler(BaseHTTPRequestHandler):
 
 def create_server(host: str = "127.0.0.1", port: int = 8000, api: SafeRouteAPI = None,
                   static_dir: Optional[Path] = None) -> ThreadingHTTPServer:
+    created_here = api is None
     api = api or SafeRouteAPI()
+    if created_here:
+        # Move the one-time CUDA/YOLO initialisation out of the first user
+        # request. Tests inject fakes and intentionally skip this.
+        try:
+            api.detector_warmup_ms = api.pipeline.warmup_detector()
+            print(f"[warmup] detector ready in {api.detector_warmup_ms} ms", flush=True)
+        except Exception as exc:  # noqa: BLE001 - startup evidence must stay truthful
+            api.detector_warmup_ms = None
+            print(f"[warmup] FAILED: {type(exc).__name__}: {exc}", flush=True)
+    else:
+        api.detector_warmup_ms = None
     _Handler.api = api
     if static_dir is not None:
         _Handler.static_dir = Path(static_dir)

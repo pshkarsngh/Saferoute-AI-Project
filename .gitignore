@@ -35,6 +35,8 @@ Thumbs.db
 models/
 logs/
 .ultralytics/
+# Ultralytics created this capitalised cache directory in the workspace on Windows.
+Ultralytics/
 weights/
 *.pt
 *.onnx

@@ -1,0 +1,169 @@
+{
+  "phase": "ACCURACY-COMPARE",
+  "generated_at_utc": "2026-11-27T18:32:00.916080+00:00",
+  "source_of_truth": "measured JSON reports in reports/accuracy; historical values are REPORTED only",
+  "historical_reported": {
+    "v1@0.25": {
+      "precision": 0.346,
+      "recall": 0.26,
+      "f1": 0.297,
+      "pothole_f1": 0.352,
+      "crack_f1": 0.261,
+      "background_clean_rate": 0.282,
+      "source": "docs/reports/PHASE_24F_CONFIDENCE_SWEEP.md (REPORTED)"
+    },
+    "v2@0.25": {
+      "precision": 0.312,
+      "recall": 0.343,
+      "f1": 0.327,
+      "pothole_f1": 0.373,
+      "crack_f1": 0.298,
+      "background_clean_rate": 0.148,
+      "source": "docs/reports/PHASE_24F_CONFIDENCE_SWEEP.md (REPORTED)"
+    }
+  },
+  "frozen_thresholds": {
+    "f1_gt": 0.327,
+    "precision_min": 0.3,
+    "background_clean_rate_min": 0.148,
+    "per_class_max_regression": 0.02,
+    "historical_pothole_f1": 0.373,
+    "historical_crack_f1": 0.298,
+    "source": "docs/reports/ACCURACY_V4_PLAN.md (frozen before training)"
+  },
+  "measured": {
+    "v4_full": {
+      "precision": 0.3861,
+      "recall": 0.1917,
+      "f1": 0.2562,
+      "pothole_f1": 0.294,
+      "crack_f1": 0.2368,
+      "background_clean_rate": 0.7383,
+      "tp": 195,
+      "fp": 310,
+      "fn": 822,
+      "checkpoint": "models/training/_tmp_v4_clean/candidate_v4/weights/best.pt",
+      "sha256": "9CA83543124FD4F235D55B8772A5DC1122B1BAF1B13563DE6785E8EFA4DDFB1E",
+      "images": 601,
+      "integrity_ok": true
+    },
+    "v4_v3_unseen": {
+      "precision": 0.4262,
+      "recall": 0.1793,
+      "f1": 0.2524,
+      "pothole_f1": 0.1667,
+      "crack_f1": 0.3469,
+      "background_clean_rate": null,
+      "tp": 26,
+      "fp": 35,
+      "fn": 119,
+      "checkpoint": "models/training/_tmp_v4_clean/candidate_v4/weights/best.pt",
+      "sha256": "9CA83543124FD4F235D55B8772A5DC1122B1BAF1B13563DE6785E8EFA4DDFB1E",
+      "images": 40,
+      "integrity_ok": true
+    },
+    "v5_full": {
+      "precision": 0.3892,
+      "recall": 0.1849,
+      "f1": 0.2507,
+      "pothole_f1": 0.2824,
+      "crack_f1": 0.2343,
+      "background_clean_rate": 0.7181,
+      "tp": 188,
+      "fp": 295,
+      "fn": 829,
+      "checkpoint": "models/training/_tmp_v5_yolo26n/candidate_v5/weights/best.pt",
+      "sha256": "919A3075FFDCBED84157BA9B18117ACC4CF9C281C809072282527E70DD97F800",
+      "images": 601,
+      "integrity_ok": true
+    },
+    "v5_v3_unseen": {
+      "precision": 0.5312,
+      "recall": 0.1172,
+      "f1": 0.1921,
+      "pothole_f1": 0.25,
+      "crack_f1": 0.0923,
+      "background_clean_rate": null,
+      "tp": 17,
+      "fp": 15,
+      "fn": 128,
+      "checkpoint": "models/training/_tmp_v5_yolo26n/candidate_v5/weights/best.pt",
+      "sha256": "919A3075FFDCBED84157BA9B18117ACC4CF9C281C809072282527E70DD97F800",
+      "images": 40,
+      "integrity_ok": true
+    },
+    "v3_v3_unseen": {
+      "precision": 0.5714,
+      "recall": 0.0552,
+      "f1": 0.1006,
+      "pothole_f1": 0.1373,
+      "crack_f1": 0.0351,
+      "background_clean_rate": null,
+      "tp": 8,
+      "fp": 6,
+      "fn": 137,
+      "checkpoint": "models/training/_tmp_v3_candidate/candidate_v3/weights/best.pt",
+      "sha256": "8574AB43C84C47FE7AF8030FAAC681A135024A73D2B740910B47425677EC472D",
+      "images": 40,
+      "integrity_ok": true
+    },
+    "smoke_full": {
+      "precision": 0.8056,
+      "recall": 0.057,
+      "f1": 0.1065,
+      "pothole_f1": 0.2482,
+      "crack_f1": 0.0151,
+      "background_clean_rate": 0.9933,
+      "tp": 58,
+      "fp": 14,
+      "fn": 959,
+      "checkpoint": "models/training/saferoute-yolo11-v2/weights/best.pt",
+      "sha256": "19619F9934D346600717C8D6C395E7E307B6FB8842F738A225B5B02060B916D0",
+      "images": 601,
+      "integrity_ok": true
+    }
+  },
+  "candidate_decisions": {
+    "v4": {
+      "evaluated": true,
+      "checks": {
+        "f1_gt_0.327": false,
+        "precision_ge_0.300": true,
+        "background_clean_ge_0.148": true,
+        "pothole_f1_no_regression": false,
+        "crack_f1_no_regression": false,
+        "integrity_ok": true
+      },
+      "all_pass": false
+    },
+    "v5": {
+      "evaluated": true,
+      "checks": {
+        "f1_gt_0.327": false,
+        "precision_ge_0.300": true,
+        "background_clean_ge_0.148": true,
+        "pothole_f1_no_regression": false,
+        "crack_f1_no_regression": false,
+        "integrity_ok": true
+      },
+      "all_pass": false
+    }
+  },
+  "v4_decision": {
+    "evaluated": true,
+    "checks": {
+      "f1_gt_0.327": false,
+      "precision_ge_0.300": true,
+      "background_clean_ge_0.148": true,
+      "pothole_f1_no_regression": false,
+      "crack_f1_no_regression": false,
+      "integrity_ok": true
+    },
+    "all_pass": false
+  },
+  "limitations": [
+    "v3 is evaluated only on the 40 images it never saw; its full 601-image metrics would be contaminated.",
+    "No candidate is independently validated; UNVERIFIED_MODEL remains the truthful status.",
+    "Promotion to the serving config is a separate explicit decision, not implied by this comparison."
+  ]
+}

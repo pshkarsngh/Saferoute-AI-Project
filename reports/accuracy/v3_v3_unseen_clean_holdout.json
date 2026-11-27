@@ -1,0 +1,2228 @@
+{
+  "phase": "ACCURACY-CLEAN-EVAL",
+  "generated_at_utc": "2026-11-27T17:37:51.424760+00:00",
+  "tag": "v3",
+  "mode": "evaluation-only (application detector, leakage-controlled holdout)",
+  "checkpoint": {
+    "path": "models/training/_tmp_v3_candidate/candidate_v3/weights/best.pt",
+    "sha256_before": "8574AB43C84C47FE7AF8030FAAC681A135024A73D2B740910B47425677EC472D",
+    "sha256_after": "8574AB43C84C47FE7AF8030FAAC681A135024A73D2B740910B47425677EC472D",
+    "bytes": 21251427,
+    "smoke_marker": null,
+    "is_smoke_substitute": false,
+    "model_status": "UNVERIFIED_MODEL",
+    "detection_validated": false
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.3",
+    "detector_version": "detect-v2",
+    "device": "0",
+    "device_reason": "requested: cuda"
+  },
+  "scope": {
+    "name": "v3_unseen",
+    "definition": "subset of the above that is in derived val (unseen by v3 candidate)",
+    "images": 40,
+    "gt_boxes_total": 145,
+    "gt_by_class": {
+      "pothole": 93,
+      "crack": 52
+    },
+    "background_only_images": 0,
+    "original_split_hashes": {
+      "train": "F98AEDF424231DC999E0530777544712467F9C698527B3BDEC22952942FD61AE",
+      "val": "E808C3015A6A4EEE38458D5D99D1B62B9595E5EB79B20EB37AD5196E64FCA850",
+      "test": "E21B12C2E93C56697EA63CE4357BCAC1003E2298D223CEAD83BE47FCD8DCC820"
+    }
+  },
+  "application_detector": {
+    "module": "src.detection.detector.HazardDetector",
+    "imgsz": 640,
+    "iou_nms": 0.45,
+    "max_det": 300,
+    "conf_floor": 0.05,
+    "match_iou": 0.5,
+    "source": "config/detection.yaml (unchanged by this evaluation)"
+  },
+  "global_sweep": [
+    {
+      "overall": {
+        "tp": 58,
+        "fp": 265,
+        "fn": 87,
+        "precision": 0.1796,
+        "recall": 0.4,
+        "f1": 0.2479
+      },
+      "pothole": {
+        "tp": 41,
+        "fp": 110,
+        "fn": 52,
+        "precision": 0.2715,
+        "recall": 0.4409,
+        "f1": 0.3361
+      },
+      "crack": {
+        "tp": 17,
+        "fp": 155,
+        "fn": 35,
+        "precision": 0.0988,
+        "recall": 0.3269,
+        "f1": 0.1518
+      },
+      "threshold": 0.05
+    },
+    {
+      "overall": {
+        "tp": 30,
+        "fp": 95,
+        "fn": 115,
+        "precision": 0.24,
+        "recall": 0.2069,
+        "f1": 0.2222
+      },
+      "pothole": {
+        "tp": 25,
+        "fp": 43,
+        "fn": 68,
+        "precision": 0.3676,
+        "recall": 0.2688,
+        "f1": 0.3106
+      },
+      "crack": {
+        "tp": 5,
+        "fp": 52,
+        "fn": 47,
+        "precision": 0.0877,
+        "recall": 0.0962,
+        "f1": 0.0917
+      },
+      "threshold": 0.1
+    },
+    {
+      "overall": {
+        "tp": 18,
+        "fp": 39,
+        "fn": 127,
+        "precision": 0.3158,
+        "recall": 0.1241,
+        "f1": 0.1782
+      },
+      "pothole": {
+        "tp": 16,
+        "fp": 17,
+        "fn": 77,
+        "precision": 0.4848,
+        "recall": 0.172,
+        "f1": 0.254
+      },
+      "crack": {
+        "tp": 2,
+        "fp": 22,
+        "fn": 50,
+        "precision": 0.0833,
+        "recall": 0.0385,
+        "f1": 0.0526
+      },
+      "threshold": 0.15
+    },
+    {
+      "overall": {
+        "tp": 11,
+        "fp": 15,
+        "fn": 134,
+        "precision": 0.4231,
+        "recall": 0.0759,
+        "f1": 0.1287
+      },
+      "pothole": {
+        "tp": 10,
+        "fp": 7,
+        "fn": 83,
+        "precision": 0.5882,
+        "recall": 0.1075,
+        "f1": 0.1818
+      },
+      "crack": {
+        "tp": 1,
+        "fp": 8,
+        "fn": 51,
+        "precision": 0.1111,
+        "recall": 0.0192,
+        "f1": 0.0328
+      },
+      "threshold": 0.2
+    },
+    {
+      "overall": {
+        "tp": 8,
+        "fp": 6,
+        "fn": 137,
+        "precision": 0.5714,
+        "recall": 0.0552,
+        "f1": 0.1006
+      },
+      "pothole": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 86,
+        "precision": 0.7778,
+        "recall": 0.0753,
+        "f1": 0.1373
+      },
+      "crack": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 51,
+        "precision": 0.2,
+        "recall": 0.0192,
+        "f1": 0.0351
+      },
+      "threshold": 0.25
+    },
+    {
+      "overall": {
+        "tp": 7,
+        "fp": 3,
+        "fn": 138,
+        "precision": 0.7,
+        "recall": 0.0483,
+        "f1": 0.0903
+      },
+      "pothole": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 87,
+        "precision": 0.8571,
+        "recall": 0.0645,
+        "f1": 0.12
+      },
+      "crack": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 51,
+        "precision": 0.3333,
+        "recall": 0.0192,
+        "f1": 0.0364
+      },
+      "threshold": 0.3
+    },
+    {
+      "overall": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 143,
+        "precision": 0.6667,
+        "recall": 0.0138,
+        "f1": 0.027
+      },
+      "pothole": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 91,
+        "precision": 0.6667,
+        "recall": 0.0215,
+        "f1": 0.0417
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.35
+    },
+    {
+      "overall": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 144,
+        "precision": 1.0,
+        "recall": 0.0069,
+        "f1": 0.0137
+      },
+      "pothole": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 92,
+        "precision": 1.0,
+        "recall": 0.0108,
+        "f1": 0.0213
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.4
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.45
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.5
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.55
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.6
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.65
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.7
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.75
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.8
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.85
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 145,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 93,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.9
+    }
+  ],
+  "at_configured_conf_0_25": {
+    "overall": {
+      "tp": 8,
+      "fp": 6,
+      "fn": 137,
+      "precision": 0.5714,
+      "recall": 0.0552,
+      "f1": 0.1006
+    },
+    "pothole": {
+      "tp": 7,
+      "fp": 2,
+      "fn": 86,
+      "precision": 0.7778,
+      "recall": 0.0753,
+      "f1": 0.1373
+    },
+    "crack": {
+      "tp": 1,
+      "fp": 4,
+      "fn": 51,
+      "precision": 0.2,
+      "recall": 0.0192,
+      "f1": 0.0351
+    },
+    "threshold": 0.25
+  },
+  "integrity": {
+    "checkpoint_sha256_unchanged": true,
+    "labels_merkle_before": "9E68322FC0038D2DD6778B61E7F82A6EDB4B81EB4A142CD369A253B346964CD4",
+    "labels_merkle_after": "9E68322FC0038D2DD6778B61E7F82A6EDB4B81EB4A142CD369A253B346964CD4",
+    "content_unchanged": true
+  },
+  "limitations": [
+    "Same-source internal holdout; not an independent licensed dataset.",
+    "Only pothole and crack are scored; unsupported classes are excluded, not relabelled.",
+    "No route ground truth exists; FP/km is not measured."
+  ],
+  "per_image": [
+    {
+      "image_id": "20250223_143815",
+      "gt": {
+        "pothole": 3,
+        "crack": 4
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.067
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0506
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143826",
+      "gt": {
+        "pothole": 1,
+        "crack": 0
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.1963
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1112
+        },
+        {
+          "class": "crack",
+          "confidence": 0.111
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0728
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0622
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0597
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0581
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0514
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143834",
+      "gt": {
+        "pothole": 1,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.0769
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0576
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0544
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0509
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143847",
+      "gt": {
+        "pothole": 2,
+        "crack": 5
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.1979
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1649
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1099
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0985
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0543
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0508
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143902",
+      "gt": {
+        "pothole": 1,
+        "crack": 0
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2491
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0641
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143908",
+      "gt": {
+        "pothole": 3,
+        "crack": 3
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2067
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.18
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.163
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1437
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1087
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1073
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0901
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0889
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0814
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0659
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0655
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0514
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143917",
+      "gt": {
+        "pothole": 11,
+        "crack": 2
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.3465
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.334
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1466
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1416
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0902
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0854
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0811
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0715
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0589
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0572
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.052
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0517
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143928",
+      "gt": {
+        "pothole": 1,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.3409
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1174
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0762
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0508
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143943",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.4245
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0983
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0913
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0853
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0809
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0784
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0683
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0621
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143954",
+      "gt": {
+        "pothole": 0,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.3457
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1389
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1266
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1213
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.108
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0669
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0582
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0547
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_143958",
+      "gt": {
+        "pothole": 0,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.1916
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1143
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0915
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0875
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0835
+        },
+        {
+          "class": "crack",
+          "confidence": 0.062
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0511
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144012",
+      "gt": {
+        "pothole": 5,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2432
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1597
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1363
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0942
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0904
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0828
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0648
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0619
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0562
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0554
+        },
+        {
+          "class": "crack",
+          "confidence": 0.055
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0534
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0505
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0503
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144019",
+      "gt": {
+        "pothole": 3,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.3558
+        },
+        {
+          "class": "crack",
+          "confidence": 0.25
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1248
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1224
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1199
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1174
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1122
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1073
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1073
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0885
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0847
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0751
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0721
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0701
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0694
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0693
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0565
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144025",
+      "gt": {
+        "pothole": 1,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2236
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1632
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1206
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0882
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0874
+        },
+        {
+          "class": "crack",
+          "confidence": 0.083
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0801
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0603
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144041",
+      "gt": {
+        "pothole": 9,
+        "crack": 2
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2759
+        },
+        {
+          "class": "crack",
+          "confidence": 0.2292
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.2278
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1448
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1273
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1258
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.116
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1088
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0972
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0951
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0936
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0822
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0812
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0763
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0754
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0702
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0682
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0612
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0609
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0546
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0526
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0511
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144234",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2203
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1999
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1767
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1372
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1281
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1271
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1004
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0843
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0832
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0621
+        },
+        {
+          "class": "crack",
+          "confidence": 0.057
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0509
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144242",
+      "gt": {
+        "pothole": 5,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.1761
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1683
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1639
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1596
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1296
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1229
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1053
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0709
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0647
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0559
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0511
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144246",
+      "gt": {
+        "pothole": 1,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.1467
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1205
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1068
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0938
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0844
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0801
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0654
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0599
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144304",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.2103
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1004
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0903
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0893
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0699
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0672
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0578
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0519
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144310",
+      "gt": {
+        "pothole": 5,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.3015
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1939
+        },
+        {
+          "class": "crack",
+          "confidence": 0.155
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1318
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1115
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0914
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0789
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0564
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144352",
+      "gt": {
+        "pothole": 3,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.1779
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1613
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1537
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1417
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1278
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1187
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0817
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0766
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0615
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0557
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144821",
+      "gt": {
+        "pothole": 0,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.1403
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0939
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0895
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0723
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0506
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144828",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.1328
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1039
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0946
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144836",
+      "gt": {
+        "pothole": 3,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.192
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1561
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1392
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1129
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0954
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0927
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0777
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0776
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0602
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0592
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144843",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.256
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1812
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1222
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1134
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0919
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0854
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0821
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0754
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0734
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0633
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0509
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0501
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144853",
+      "gt": {
+        "pothole": 4,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.1605
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1046
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0867
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0838
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0821
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0809
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0803
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0654
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0547
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144906",
+      "gt": {
+        "pothole": 1,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.2423
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1179
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1058
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.102
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0984
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0949
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0889
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0794
+        },
+        {
+          "class": "crack",
+          "confidence": 0.077
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0734
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0708
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0683
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0678
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0634
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0632
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0619
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0572
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0529
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144911",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.3327
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1804
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1708
+        },
+        {
+          "class": "crack",
+          "confidence": 0.138
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1231
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1194
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1147
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1022
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0928
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0904
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0904
+        },
+        {
+          "class": "crack",
+          "confidence": 0.072
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0631
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0621
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0505
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0504
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144934",
+      "gt": {
+        "pothole": 0,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2179
+        },
+        {
+          "class": "crack",
+          "confidence": 0.169
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1418
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1017
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1009
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1008
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0867
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0827
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0798
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0754
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0737
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0731
+        },
+        {
+          "class": "crack",
+          "confidence": 0.065
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0591
+        },
+        {
+          "class": "crack",
+          "confidence": 0.058
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0564
+        },
+        {
+          "class": "crack",
+          "confidence": 0.055
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0519
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0517
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144944",
+      "gt": {
+        "pothole": 0,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.0871
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0596
+        }
+      ]
+    },
+    {
+      "image_id": "20250223_144948",
+      "gt": {
+        "pothole": 0,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.233
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1908
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1209
+        },
+        {
+          "class": "crack",
+          "confidence": 0.114
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0852
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0594
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0585
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0578
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0564
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0553
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0547
+        },
+        {
+          "class": "crack",
+          "confidence": 0.051
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h29m54s028",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.1687
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0947
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0813
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h30m10s410",
+      "gt": {
+        "pothole": 4,
+        "crack": 1
+      },
+      "candidates": []
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h30m23s580",
+      "gt": {
+        "pothole": 3,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.1076
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0759
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.072
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0624
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0536
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h30m26s004",
+      "gt": {
+        "pothole": 3,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.2618
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.2314
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0974
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0684
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.066
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h30m27s923",
+      "gt": {
+        "pothole": 3,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.3196
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1828
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0549
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0511
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h31m01s683",
+      "gt": {
+        "pothole": 0,
+        "crack": 3
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.0848
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h31m12s715",
+      "gt": {
+        "pothole": 1,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "crack",
+          "confidence": 0.17
+        },
+        {
+          "class": "crack",
+          "confidence": 0.1256
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0704
+        },
+        {
+          "class": "crack",
+          "confidence": 0.0665
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.0517
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h31m38s257",
+      "gt": {
+        "pothole": 2,
+        "crack": 1
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.3793
+        },
+        {
+          "class": "pothole",
+          "confidence": 0.1833
+        }
+      ]
+    },
+    {
+      "image_id": "vlcsnap_2025-03-16-15h31m42s236",
+      "gt": {
+        "pothole": 0,
+        "crack": 2
+      },
+      "candidates": [
+        {
+          "class": "pothole",
+          "confidence": 0.0863
+        }
+      ]
+    }
+  ]
+}

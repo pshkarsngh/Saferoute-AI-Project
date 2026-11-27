@@ -1,0 +1,46 @@
+{
+  "phase": "ACCURACY-CLEAN-SPLIT",
+  "generated_at_utc": "2026-11-27T16:41:48.576293+00:00",
+  "generator": "scripts/accuracy/build_clean_split.py",
+  "generator_sha256": "B6DA12FBC54D31A69D36A4D850664AB1A88C5AF2DEAB751611DFBD06B6CF135C",
+  "purpose": "Train candidates only on images from the ORIGINAL train split and keep the ORIGINAL val+test images as a genuinely unseen test set for v1/v2 and new runs.",
+  "source_of_truth": {
+    "original_splits": {
+      "train": "F98AEDF424231DC999E0530777544712467F9C698527B3BDEC22952942FD61AE",
+      "val": "E808C3015A6A4EEE38458D5D99D1B62B9595E5EB79B20EB37AD5196E64FCA850",
+      "test": "E21B12C2E93C56697EA63CE4357BCAC1003E2298D223CEAD83BE47FCD8DCC820"
+    },
+    "derived_splits": {
+      "train": "64357D46EEDFA854FB91160DE17E07EFC9637AC84A2B91E7192BBC61C16787AA",
+      "val": "942F363A30080EDD048B7705897F69FDF97FB8D1C2C3B2FCA0AA17D1D7CD43A2",
+      "test": "A870C730F3570B746F6E6D809D7E664C84694826B5BCB9A5623F4FE2CBDDE3C3"
+    },
+    "derived_labels_dir": "data\\derived_2class\\labels",
+    "derived_labels_note": "PHASE 24C approved two-class labels: manhole removed only in the derived copy; zero-area annotation dropped only in the derived copy."
+  },
+  "counts": {
+    "train": 837,
+    "val": 138,
+    "test": 601
+  },
+  "split_sha256": {
+    "train": "D9E83E64758E0BD0C2E50AA1D6B8E7AAD19AA184D6793B871757459CBDA094CF",
+    "val": "AB2BB4C61713F05BBF0B8F293323873ABB551DD8D09BF53054EFCE1F8E323D5C",
+    "test": "2D25A811EC60C6DF4092B366288E715A5DD9D132A120C9A428AA551380AC1E51"
+  },
+  "dataset_yaml_sha256": "95CBAC3CEF2E8E6E8A48787459B4D1A15763E306B73462DB5C3317404F241C20",
+  "excluded_from_test_missing_derived_label": [
+    "vlcsnap-2025-02-19-14h41m49s395",
+    "vlcsnap-2025-02-19-15h03m10s511"
+  ],
+  "isolation": {
+    "train_vs_val": 0,
+    "train_vs_test": 0,
+    "val_vs_test": 0
+  },
+  "limitations": [
+    "Single dashcam source; this is an internal same-source holdout, NOT an independent dataset.",
+    "Derived labels inherit all PHASE 24C decisions and their documented uncertainties.",
+    "No route ground truth exists; FP/km cannot be measured."
+  ]
+}

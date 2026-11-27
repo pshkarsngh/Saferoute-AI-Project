@@ -34,7 +34,8 @@
 
 Record the exact test count and result. A first-run Torch DLL error (`WinError 4551` on
 `shm.dll`) was observed once in this workspace and disappeared on rerun; rerun before
-trusting a failure. Baseline at the time of writing: **469 tests, OK**.
+trusting a failure. Baseline at the time of writing: **469 tests, OK**. Latest run
+after the accuracy and warmup harness additions: **478 tests, OK** (evidence row 1).
 
 ## Gate 2 — Dataset governance
 
@@ -105,7 +106,13 @@ rewrite them.
 
 | Gate | Command | Output artifact | Result | Verified by | Date |
 |---|---|---|---|---|---|
-| 1 | `unittest discover -s tests` | console log | 469 OK (baseline) | — | 2026-11-27 |
+| 1 | `unittest discover -s tests` | console log | **478 OK** (after accuracy + warmup harness tests) | — | 2026-11-27 |
+| 1a | `python scripts/accuracy/build_clean_split.py` | `reports/accuracy/clean_split_manifest.json` | 837/138/601, zero overlap | — | 2026-11-27 |
+| 1b | `python scripts/accuracy/train_clean_candidate.py config/training_v4_clean.yaml` | `reports/accuracy/v4_training_run.json` | interrupted at epoch 12; resumed from `last.pt`, completed at epoch 37 (see `docs/reports/ACCURACY_V4_RESULTS.md`) | — | 2026-11-27 |
+| 1b2 | `python scripts/accuracy/train_clean_candidate.py config/training_v5_yolo26n.yaml` | `reports/accuracy/v5_training_run.json` | completed at epoch 28; elapsed 2871.55 s; base weights provenance/licence unverified (see `docs/reports/ACCURACY_V5_RESULTS.md`) | — | 2026-11-27 |
+| 1c | `python scripts/accuracy/evaluate_clean_holdout.py ...` | `reports/accuracy/*_clean_holdout.json` | measured: v4 full F1 0.256, v5 full F1 0.251 @0.25 (601 images); neither meets the frozen 0.327 threshold | — | 2026-11-27 |
+| 1d | `python scripts/accuracy/compare_candidates.py` | `reports/accuracy/candidate_comparison.json` | v4 and v5 both `NOT PROMOTABLE`; thresholds unchanged after results | — | 2026-11-27 |
+| 1e | `python scripts/accuracy/benchmark_latency.py` | `reports/accuracy/latency_benchmark.json`, `docs/reports/LATENCY_BENCHMARK.md` | real timings: cold first detect 4966.1 ms, startup warmup 4954.4 ms, warmed detect mean 40.3 ms; no artificial delay | — | 2026-11-27 |
 | 2 | — | — | — | — | — |
 | 3 | — | — | — | — | — |
 | 4 | — | — | — | — | — |

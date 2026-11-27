@@ -1,0 +1,120 @@
+{
+  "phase": "ACCURACY-EVAL",
+  "generated_utc": "2026-11-27T17:39:31.639169+00:00",
+  "checkpoint": {
+    "path": "models\\training\\_tmp_v4_clean\\candidate_v4\\weights\\best.pt",
+    "sha256": "9CA83543124FD4F235D55B8772A5DC1122B1BAF1B13563DE6785E8EFA4DDFB1E",
+    "bytes": 5462362,
+    "smoke_marker": null,
+    "is_smoke_substitute": false,
+    "note": "No smoke marker beside checkpoint."
+  },
+  "dataset": {
+    "config_path": "data\\dataset_clean.yaml",
+    "config_sha256": "95CBAC3CEF2E8E6E8A48787459B4D1A15763E306B73462DB5C3317404F241C20",
+    "split": "test",
+    "split_sha256": {
+      "train": "D9E83E64758E0BD0C2E50AA1D6B8E7AAD19AA184D6793B871757459CBDA094CF",
+      "val": "AB2BB4C61713F05BBF0B8F293323873ABB551DD8D09BF53054EFCE1F8E323D5C",
+      "test": "2D25A811EC60C6DF4092B366288E715A5DD9D132A120C9A428AA551380AC1E51"
+    },
+    "split_counts": {
+      "train": 837,
+      "val": 138,
+      "test": 601
+    },
+    "classes": {
+      "0": "pothole",
+      "1": "crack"
+    }
+  },
+  "evaluation": {
+    "imgsz": 640,
+    "batch": 16,
+    "conf_floor": 0.001,
+    "started_utc": "2026-11-27T17:38:36.025668+00:00",
+    "finished_utc": "2026-11-27T17:39:31.638831+00:00",
+    "duration_seconds": 55.61
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "ultralytics": "8.4.163"
+  },
+  "metrics": {
+    "overall": {
+      "precision": 0.275844,
+      "recall": 0.290357,
+      "f1": 0.282915,
+      "mAP50": 0.20116,
+      "mAP50_95": 0.068584
+    },
+    "per_class": [
+      {
+        "precision": 0.350224,
+        "recall": 0.28453,
+        "mAP50": 0.253848,
+        "mAP50_95": 0.091402,
+        "class_id": 0,
+        "class_name": "pothole"
+      },
+      {
+        "precision": 0.201465,
+        "recall": 0.296183,
+        "mAP50": 0.148472,
+        "mAP50_95": 0.045766,
+        "class_id": 1,
+        "class_name": "crack"
+      }
+    ],
+    "speed_per_image_ms": {
+      "preprocess": 1.828,
+      "inference": 2.796,
+      "loss": 0.001,
+      "postprocess": 2.654
+    },
+    "confusion_matrix": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "reference_v2_reported": {
+    "source": "reports/phase24d/v2_metrics.json (REPORTED, checkpoint now missing)",
+    "overall": {
+      "precision": 0.573405,
+      "recall": 0.701783,
+      "f1": 0.631131,
+      "mAP50": 0.579049,
+      "mAP50_95": 0.328326
+    },
+    "pothole": {
+      "mAP50": 0.3785,
+      "mAP50_95": 0.192203
+    },
+    "crack": {
+      "mAP50": 0.779598,
+      "mAP50_95": 0.464449
+    }
+  },
+  "limitations": [
+    "Test split is used ONCE for final reporting; model selection must use val.",
+    "Dataset is a single dashcam source; metrics do not generalise to other cities/cameras.",
+    "No independent dataset exists (data/independent/ absent); Phase 42 remains NOT_ASSESSED."
+  ]
+}

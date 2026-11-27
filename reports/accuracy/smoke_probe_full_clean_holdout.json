@@ -1,0 +1,575 @@
+{
+  "phase": "ACCURACY-CLEAN-EVAL",
+  "generated_at_utc": "2026-11-27T16:42:41.493199+00:00",
+  "tag": "smoke_probe",
+  "mode": "evaluation-only (application detector, leakage-controlled holdout)",
+  "checkpoint": {
+    "path": "models/training/saferoute-yolo11-v2/weights/best.pt",
+    "sha256_before": "19619F9934D346600717C8D6C395E7E307B6FB8842F738A225B5B02060B916D0",
+    "sha256_after": "19619F9934D346600717C8D6C395E7E307B6FB8842F738A225B5B02060B916D0",
+    "bytes": 5443482,
+    "smoke_marker": "models/training/saferoute-yolo11-v2/P0_SMOKE_SUBSTITUTE.json",
+    "is_smoke_substitute": true,
+    "model_status": "SMOKE_SUBSTITUTE",
+    "detection_validated": false
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.3",
+    "detector_version": "detect-v2",
+    "device": "0",
+    "device_reason": "requested: cuda"
+  },
+  "scope": {
+    "name": "full",
+    "definition": "derived images whose stems are in ORIGINAL val/test",
+    "images": 5,
+    "gt_boxes_total": 19,
+    "gt_by_class": {
+      "pothole": 11,
+      "crack": 8
+    },
+    "background_only_images": 0,
+    "original_split_hashes": {
+      "train": "F98AEDF424231DC999E0530777544712467F9C698527B3BDEC22952942FD61AE",
+      "val": "E808C3015A6A4EEE38458D5D99D1B62B9595E5EB79B20EB37AD5196E64FCA850",
+      "test": "E21B12C2E93C56697EA63CE4357BCAC1003E2298D223CEAD83BE47FCD8DCC820"
+    }
+  },
+  "application_detector": {
+    "module": "src.detection.detector.HazardDetector",
+    "imgsz": 640,
+    "iou_nms": 0.45,
+    "max_det": 300,
+    "conf_floor": 0.05,
+    "match_iou": 0.5,
+    "source": "config/detection.yaml (unchanged by this evaluation)"
+  },
+  "global_sweep": [
+    {
+      "overall": {
+        "tp": 5,
+        "fp": 14,
+        "fn": 14,
+        "precision": 0.2632,
+        "recall": 0.2632,
+        "f1": 0.2632
+      },
+      "pothole": {
+        "tp": 5,
+        "fp": 12,
+        "fn": 6,
+        "precision": 0.2941,
+        "recall": 0.4545,
+        "f1": 0.3571
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.05
+    },
+    {
+      "overall": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 15,
+        "precision": 0.4444,
+        "recall": 0.2105,
+        "f1": 0.2857
+      },
+      "pothole": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 7,
+        "precision": 0.4444,
+        "recall": 0.3636,
+        "f1": 0.4
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.1
+    },
+    {
+      "overall": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 16,
+        "precision": 0.6,
+        "recall": 0.1579,
+        "f1": 0.25
+      },
+      "pothole": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.6,
+        "recall": 0.2727,
+        "f1": 0.375
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.15
+    },
+    {
+      "overall": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 16,
+        "precision": 1.0,
+        "recall": 0.1579,
+        "f1": 0.2727
+      },
+      "pothole": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.2727,
+        "f1": 0.4286
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.2
+    },
+    {
+      "overall": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 17,
+        "precision": 1.0,
+        "recall": 0.1053,
+        "f1": 0.1905
+      },
+      "pothole": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.25
+    },
+    {
+      "overall": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 17,
+        "precision": 1.0,
+        "recall": 0.1053,
+        "f1": 0.1905
+      },
+      "pothole": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.3
+    },
+    {
+      "overall": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 17,
+        "precision": 1.0,
+        "recall": 0.1053,
+        "f1": 0.1905
+      },
+      "pothole": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.35
+    },
+    {
+      "overall": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 18,
+        "precision": 1.0,
+        "recall": 0.0526,
+        "f1": 0.1
+      },
+      "pothole": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.0909,
+        "f1": 0.1667
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.4
+    },
+    {
+      "overall": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 18,
+        "precision": 1.0,
+        "recall": 0.0526,
+        "f1": 0.1
+      },
+      "pothole": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.0909,
+        "f1": 0.1667
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.45
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.5
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.55
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.6
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.65
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.7
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.75
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.8
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.85
+    },
+    {
+      "overall": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "pothole": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "crack": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "threshold": 0.9
+    }
+  ],
+  "at_configured_conf_0_25": {
+    "overall": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 17,
+      "precision": 1.0,
+      "recall": 0.1053,
+      "f1": 0.1905
+    },
+    "pothole": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 9,
+      "precision": 1.0,
+      "recall": 0.1818,
+      "f1": 0.3077
+    },
+    "crack": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "threshold": 0.25
+  },
+  "integrity": {
+    "checkpoint_sha256_unchanged": true,
+    "labels_merkle_before": "36D002CF5964F74FD533D3254F692DBCE7F113EB814E8D612329620141B2FDFD",
+    "labels_merkle_after": "36D002CF5964F74FD533D3254F692DBCE7F113EB814E8D612329620141B2FDFD",
+    "content_unchanged": true
+  },
+  "limitations": [
+    "Same-source internal holdout; not an independent licensed dataset.",
+    "Only pothole and crack are scored; unsupported classes are excluded, not relabelled.",
+    "No route ground truth exists; FP/km is not measured."
+  ]
+}

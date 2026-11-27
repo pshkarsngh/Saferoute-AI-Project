@@ -1,0 +1,66 @@
+{
+  "generated_utc": "2026-11-27T18:33:53Z",
+  "note": "Real perf_counter measurements; no artificial delay or fabricated timing.",
+  "detector_note": "Detector phases share one Python process, so the CUDA context created in Phase A can speed Phase B. Use server.detector_warmup_ms for a genuinely cold-process warmup measurement.",
+  "server_note": "Separate process. startup_to_health_ms includes imports, checkpoint load and startup warmup. Analyze requests use mock routing, no imagery and no LLM, so they measure server overhead only \u2014 not a live Mapillary route or detector inference.",
+  "detector": {
+    "image": "data\\derived_2class\\images\\20250216_164325.jpg",
+    "cold_load_ms": 5101.9,
+    "cold_first_detect_ms": 4966.1,
+    "cold_first_status": "no_detections",
+    "cold_first_stage_ms": {
+      "validate": 4.4940999996470055,
+      "preprocess": 0.7183999996414059,
+      "inference": 4957.7478999999585,
+      "postprocess": 0.028200000087963417,
+      "total": 4966.093299999557
+    },
+    "warm_path_load_ms": 122.0,
+    "cold_warmup_ms": 237.8,
+    "warmup_ms": 237.8,
+    "warm_detect_ms": [
+      49.5,
+      37.2,
+      34.2
+    ],
+    "warm_detect_mean_ms": 40.3,
+    "warm_status": "no_detections",
+    "warm_last_stage_ms": {
+      "validate": 3.2617999995636637,
+      "preprocess": 0.4456000006030081,
+      "inference": 27.0834000002651,
+      "postprocess": 0.011399999493733048,
+      "total": 34.1337999998359
+    },
+    "device": 0,
+    "checkpoint": "D:\\COde\\Major project\\Saferoute-AI-Project\\models\\training\\saferoute-yolo11-v2\\weights\\best.pt",
+    "model_status": "SMOKE_SUBSTITUTE"
+  },
+  "server": {
+    "port": 8765,
+    "startup_to_health_ms": 10613.1,
+    "health_error": null,
+    "detector_warmup_ms": 4954.4,
+    "model_status": "SMOKE_SUBSTITUTE",
+    "detection_validated": false,
+    "analyze": [
+      {
+        "request": 1,
+        "client_wall_ms": 26.4,
+        "server_total_ms": 6.9,
+        "status": "unassessed",
+        "routes": 2
+      },
+      {
+        "request": 2,
+        "client_wall_ms": 20.2,
+        "server_total_ms": 6.7,
+        "status": "unassessed",
+        "routes": 2
+      }
+    ],
+    "server_log": [
+      "[warmup] detector ready in 4954.4 ms"
+    ]
+  }
+}
