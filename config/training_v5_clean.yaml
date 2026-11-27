@@ -1,0 +1,71 @@
+# SafeRoute AI — YOLO11s accuracy candidate v5 (leakage-controlled clean split)
+#
+# Follows master_rules.md Rules 4, 14, 15, 16.
+# Backbone: YOLO11s (small) — 18.4MB, higher capacity for small cracks and potholes.
+# Dataset: data/dataset_clean.yaml (date-atomic, session-disjoint, zero leakage).
+
+experiment:
+  name: "saferoute-yolo11s-v5-clean"
+  model_version: "saferoute-yolo11s-v5-clean"
+  phase_id: "ACCURACY-V5"
+  date_frozen: "2026-11-27"
+
+model:
+  variant: "yolo11s"
+  pretrained_weights: "yolo11s.pt"
+  licence: "AGPL-3.0 / Enterprise"
+  download_status: "already_present_in_workspace"
+
+dataset:
+  config_path: "data/dataset_clean.yaml"
+  num_classes: 2
+  classes:
+    0: "pothole"
+    1: "crack"
+  unsupported_classes:
+    2: "manhole"
+
+hyperparameters:
+  imgsz: 640
+  batch: 12
+  epochs: 120
+  patience: 120
+  optimizer: "AdamW"
+  lr0: 0.001
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3.0
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.1
+  box: 7.5
+  cls: 0.5
+  dfl: 1.5
+  amp: true
+  seed: 42
+  deterministic: true
+  workers: 0
+  device: 0
+  cos_lr: true
+
+  augmentation:
+    mosaic: 1.0
+    mixup: 0.15
+    hsv_h: 0.015
+    hsv_s: 0.7
+    hsv_v: 0.4
+    degrees: 10.0
+    translate: 0.1
+    scale: 0.5
+    shear: 2.0
+    perspective: 0.0005
+    fliplr: 0.5
+    flipud: 0.0
+    close_mosaic: 15
+
+paths:
+  project: "models/training/_tmp_v5_clean"
+  name: "candidate_v5"
+  log_dir: "logs/training/_tmp_v5_clean"
+  save_period: 10
+  run_record: "reports/accuracy/v5_training_run.json"

@@ -90,13 +90,17 @@ def main() -> int:
         "v4_v3_unseen": load(REPORTS / "v4_v3_unseen_clean_holdout.json"),
         "v5_full": load(REPORTS / "v5_full_clean_holdout.json"),
         "v5_v3_unseen": load(REPORTS / "v5_v3_unseen_clean_holdout.json"),
+        "v5_clean120_full": load(REPORTS / "v5_clean_120ep_full_clean_holdout.json"),
+        "v5_clean120_v3_unseen": load(REPORTS / "v5_clean_120ep_v3_unseen_clean_holdout.json"),
         "v3_v3_unseen": load(REPORTS / "v3_v3_unseen_clean_holdout.json"),
         "smoke_full": load(REPORTS / "smoke_full_clean_holdout.json"),
     }
     metrics = {name: at025(record) for name, record in records.items()}
     decisions = {
         "v4": decide(metrics["v4_full"]),
+        # "v5" is the yolo26n run documented in ACCURACY_V5_RESULTS.md.
         "v5": decide(metrics["v5_full"]),
+        "v5_clean120": decide(metrics["v5_clean120_full"]),
     }
 
     comparison: Dict[str, Any] = {

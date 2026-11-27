@@ -34,10 +34,12 @@ config hash `60C2CFFB…FDC5652`; the current corrected file hashes to
 `9DF8C87F…AFD7B2`. Training hyperparameters, dataset, splits and weights were
 not changed by that documentation-only correction.
 
-An untracked workspace file `config/training_v5_clean.yaml` (hash
-`04550203…F139CD`) is **not** the executed config: its hash does not appear in
-`v5_training_run.json`, and no checkpoint/report was produced from it. It is
-excluded from this evidence set.
+A separate workspace file `config/training_v5_clean.yaml` (hash
+`04550203…F139CD`) was **not** the config used for this YOLO26n run; its hash
+does not appear in `reports/accuracy/v5_training_run.json`. It was executed
+later for a different YOLO11s 120-epoch experiment, documented in
+`docs/reports/ACCURACY_V5_CLEAN_120EP_RESULTS.md`. It is excluded from this
+YOLO26n evidence set.
 
 ## 2. Training outcome
 

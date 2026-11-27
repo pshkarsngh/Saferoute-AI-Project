@@ -1,6 +1,6 @@
 {
   "phase": "ACCURACY-COMPARE",
-  "generated_at_utc": "2026-11-27T18:32:00.916080+00:00",
+  "generated_at_utc": "2026-11-27T19:38:52.189262+00:00",
   "source_of_truth": "measured JSON reports in reports/accuracy; historical values are REPORTED only",
   "historical_reported": {
     "v1@0.25": {
@@ -92,6 +92,36 @@
       "images": 40,
       "integrity_ok": true
     },
+    "v5_clean120_full": {
+      "precision": 0.2995,
+      "recall": 0.2812,
+      "f1": 0.2901,
+      "pothole_f1": 0.3426,
+      "crack_f1": 0.2644,
+      "background_clean_rate": 0.4832,
+      "tp": 286,
+      "fp": 669,
+      "fn": 731,
+      "checkpoint": "models/training/_tmp_v5_clean/candidate_v5/weights/best.pt",
+      "sha256": "9AF95669C142600440968D9ACDEDE321B6871B38CB680E5CC24FF4F53BE10824",
+      "images": 601,
+      "integrity_ok": true
+    },
+    "v5_clean120_v3_unseen": {
+      "precision": 0.284,
+      "recall": 0.1586,
+      "f1": 0.2035,
+      "pothole_f1": 0.3077,
+      "crack_f1": 0.0625,
+      "background_clean_rate": null,
+      "tp": 23,
+      "fp": 58,
+      "fn": 122,
+      "checkpoint": "models/training/_tmp_v5_clean/candidate_v5/weights/best.pt",
+      "sha256": "9AF95669C142600440968D9ACDEDE321B6871B38CB680E5CC24FF4F53BE10824",
+      "images": 40,
+      "integrity_ok": true
+    },
     "v3_v3_unseen": {
       "precision": 0.5714,
       "recall": 0.0552,
@@ -141,6 +171,18 @@
       "checks": {
         "f1_gt_0.327": false,
         "precision_ge_0.300": true,
+        "background_clean_ge_0.148": true,
+        "pothole_f1_no_regression": false,
+        "crack_f1_no_regression": false,
+        "integrity_ok": true
+      },
+      "all_pass": false
+    },
+    "v5_clean120": {
+      "evaluated": true,
+      "checks": {
+        "f1_gt_0.327": false,
+        "precision_ge_0.300": false,
         "background_clean_ge_0.148": true,
         "pothole_f1_no_regression": false,
         "crack_f1_no_regression": false,

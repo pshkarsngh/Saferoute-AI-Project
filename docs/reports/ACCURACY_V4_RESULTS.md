@@ -97,10 +97,11 @@ seeing this result (`reports/accuracy/candidate_comparison.json`).
 
 v4 is a real improvement over the serving smoke substitute and over v3 on the
 same 40 unseen images, but it does not reach the pre-registered accuracy target.
-It stays a candidate, not a promoted or validated model. A second candidate
-(v5, locally present `yolo26n.pt`) was then trained under the **same** frozen
-criteria and also failed; see `docs/reports/ACCURACY_V5_RESULTS.md`. Neither
-candidate was promoted, and no threshold was relaxed.
+It stays a candidate, not a promoted or validated model. Two further candidates
+were trained under the **same** frozen criteria and also failed: YOLO26n v5
+(`docs/reports/ACCURACY_V5_RESULTS.md`) and a 120-epoch YOLO11s run
+(`docs/reports/ACCURACY_V5_CLEAN_120EP_RESULTS.md`). No candidate was promoted,
+and no threshold was relaxed.
 
 ## 6. What these results cannot show
 

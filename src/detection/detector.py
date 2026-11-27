@@ -6,9 +6,14 @@ Governing rules: master_rules.md Rules 1, 4, 5, 6, 7, 9, 12, 14, 16, 18, 20.
 TRD §7, ARCHITECTURE §4, §5.7, §6.
 """
 
+import os
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple, Union
+
+# Rule 1 / Ultralytics portability: ensure YOLO config uses project directory
+_WS_ROOT = Path(__file__).resolve().parent.parent.parent
+os.environ.setdefault("YOLO_CONFIG_DIR", str(_WS_ROOT / "Ultralytics"))
 
 import cv2
 import numpy as np

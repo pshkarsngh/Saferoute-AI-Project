@@ -1,0 +1,97 @@
+{
+  "phase": "ACCURACY-V5",
+  "experiment": "saferoute-yolo11s-v5-clean",
+  "model_version": "saferoute-yolo11s-v5-clean",
+  "git_commit": "a7407eab56ce38955d38f0bbba91bc325647e4f3",
+  "started_utc": "2026-11-27T18:55:00.394221+00:00",
+  "resumed_from": "models\\training\\_tmp_v5_clean\\candidate_v5\\weights\\last.pt",
+  "resumed_from_sha256": "74F9E790F8AA9703F8E511643E2962C33AAC51DD5EDD4008FBD4E3D4F4C013D7",
+  "interruption_note": "Initial run was terminated by an environment restart after epoch 12; this run resumes from its last.pt with the arguments frozen in args.yaml.",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "gpu_vram_total_mb": 8123.44,
+    "gpu_vram_free_start_mb": 7070.0
+  },
+  "artifact_hashes": {
+    "training_config": "045502032B8A21ACC6870A7E8C3B2AD3E575A7607F6C37A3DA211B78F4A139CD",
+    "dataset_yaml": "95CBAC3CEF2E8E6E8A48787459B4D1A15763E306B73462DB5C3317404F241C20",
+    "pretrained_weights": "85A76FE86DD8AFE384648546B56A7A78580C7CB7B404FC595F97969322D502D5",
+    "train_split": "D9E83E64758E0BD0C2E50AA1D6B8E7AAD19AA184D6793B871757459CBDA094CF",
+    "val_split": "AB2BB4C61713F05BBF0B8F293323873ABB551DD8D09BF53054EFCE1F8E323D5C",
+    "test_split": "2D25A811EC60C6DF4092B366288E715A5DD9D132A120C9A428AA551380AC1E51"
+  },
+  "split_counts": {
+    "train": 837,
+    "val": 138,
+    "test": 601
+  },
+  "split_isolation": {
+    "train_vs_val": 0,
+    "train_vs_test": 0,
+    "val_vs_test": 0
+  },
+  "hyperparameters": {
+    "imgsz": 640,
+    "batch": 12,
+    "epochs": 120,
+    "patience": 120,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "warmup_momentum": 0.8,
+    "warmup_bias_lr": 0.1,
+    "box": 7.5,
+    "cls": 0.5,
+    "dfl": 1.5,
+    "amp": true,
+    "seed": 42,
+    "deterministic": true,
+    "workers": 0,
+    "device": 0,
+    "cos_lr": true,
+    "augmentation": {
+      "mosaic": 1.0,
+      "mixup": 0.15,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "degrees": 10.0,
+      "translate": 0.1,
+      "scale": 0.5,
+      "shear": 2.0,
+      "perspective": 0.0005,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "close_mosaic": 15
+    }
+  },
+  "output": {
+    "project": "models\\training\\_tmp_v5_clean",
+    "name": "candidate_v5"
+  },
+  "guardrails": {
+    "serving_checkpoint_modified": false,
+    "detection_config_modified": false,
+    "original_dataset_modified": false,
+    "risk_formula_modified": false
+  },
+  "best_checkpoint": "models\\training\\_tmp_v5_clean\\candidate_v5\\weights\\last.pt",
+  "best_checkpoint_sha256": "229D736C658BC6D4DB8F7C8F7BA4C70EB9F87D55762EE6B70D54322C6FC77FD0",
+  "final_val_metrics": {
+    "metrics/precision(B)": 0.31550732817359456,
+    "metrics/recall(B)": 0.2835857592446892,
+    "metrics/mAP50(B)": 0.23651029581649247,
+    "metrics/mAP50-95(B)": 0.07860165459694579
+  },
+  "status": "COMPLETED",
+  "error": null,
+  "finished_utc": "2026-11-27T19:32:15.612622+00:00",
+  "elapsed_seconds": 2235.1
+}
