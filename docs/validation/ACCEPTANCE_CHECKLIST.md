@@ -96,6 +96,11 @@ Production readiness still requires TLS, authentication, rate limiting, deployme
 manifest, monitoring, and load/soak tests. None are present yet. A safety or accuracy
 claim must not be published before Gates 0–6 all have recorded passing evidence.
 
+`reports/phase44_bundle_manifest.json` and `reports/phase44_evidence/final_hashes.json`
+are historical snapshots. `frontend/index.html` changed after P48/P49 (timing display),
+so those recorded frontend hashes no longer match the current file; do not silently
+rewrite them.
+
 ## Evidence register (fill as gates complete)
 
 | Gate | Command | Output artifact | Result | Verified by | Date |

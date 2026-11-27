@@ -61,6 +61,10 @@ deterministic fallback explanation is returned. Routing failure is surfaced as
 | GET | `/api/analysis/{id}/explanation` | Grounded explanation |
 | POST | `/api/facilities` | Nearby facilities (separate, Rule 11) |
 
+Every `/api/analyze` response includes a real `timings_ms` breakdown with a
+`total_ms`; the web UI shows this elapsed time after each analysis. No artificial
+delay is added.
+
 ## Tests
 
 ```powershell
