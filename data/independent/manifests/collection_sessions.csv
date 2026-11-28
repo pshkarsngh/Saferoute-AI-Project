@@ -1,0 +1,2 @@
+session_id,source_id,camera_id,capture_date,country,region,route_id,image_count,split
+session_2025-02-26_test,dashcam_v1,cam0,2025-02-26,IN,KA,route_0226,216,test

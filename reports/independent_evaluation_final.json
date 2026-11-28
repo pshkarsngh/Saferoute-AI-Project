@@ -1,0 +1,1454 @@
+{
+  "phase": "PHASE_42",
+  "status": "NOT_ASSESSED",
+  "harness_only": false,
+  "gates": [
+    {
+      "gate": "dataset_independence",
+      "status": "CONDITIONAL",
+      "detail": "No error-level leakage, but warnings remain: near_duplicate group of 2 images within one session; repeated frames are not independent observations.; near_duplicate group of 2 images within one session; repeated frames are not independent observations.; near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+      "evidence": {
+        "checked_images": 216,
+        "checked_reference_images": 0,
+        "session_count": 1,
+        "is_clean": true,
+        "error_count": 0,
+        "warning_count": 20,
+        "issues": [
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h31m51s717",
+              "vlcsnap-2025-02-26-20h31m54s793"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m17s640",
+              "vlcsnap-2025-02-26-20h32m21s935"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m19s876",
+              "vlcsnap-2025-02-26-20h32m24s691"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 3 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m47s212",
+              "vlcsnap-2025-02-26-20h35m10s274",
+              "vlcsnap-2025-02-26-20h35m11s448"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m55s236",
+              "vlcsnap-2025-02-26-20h32m58s106"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h33m02s336",
+              "vlcsnap-2025-02-26-20h33m04s400"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h33m21s359",
+              "vlcsnap-2025-02-26-20h33m23s476"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 4 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h33m55s986",
+              "vlcsnap-2025-02-26-20h33m59s062",
+              "vlcsnap-2025-02-26-20h34m00s633",
+              "vlcsnap-2025-02-26-20h34m02s702"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 4 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h34m17s883",
+              "vlcsnap-2025-02-26-20h34m19s554",
+              "vlcsnap-2025-02-26-20h34m21s541",
+              "vlcsnap-2025-02-26-20h34m22s994"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h34m26s807",
+              "vlcsnap-2025-02-26-20h34m28s085"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h34m50s947",
+              "vlcsnap-2025-02-26-20h34m52s238"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 4 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h35m20s918",
+              "vlcsnap-2025-02-26-20h35m22s372",
+              "vlcsnap-2025-02-26-20h35m23s844",
+              "vlcsnap-2025-02-26-20h41m05s748"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 3 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h36m07s853",
+              "vlcsnap-2025-02-26-20h36m09s289",
+              "vlcsnap-2025-02-26-20h42m00s262"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 3 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h36m18s101",
+              "vlcsnap-2025-02-26-20h36m19s818",
+              "vlcsnap-2025-02-26-20h36m21s506"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h36m25s381",
+              "vlcsnap-2025-02-26-20h36m26s812"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h37m01s800",
+              "vlcsnap-2025-02-26-20h37m03s369"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h38m01s129",
+              "vlcsnap-2025-02-26-20h38m02s518"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h39m57s724",
+              "vlcsnap-2025-02-26-20h40m04s974"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h40m24s413",
+              "vlcsnap-2025-02-26-20h40m48s337"
+            ]
+          },
+          {
+            "kind": "near_duplicate_within_session",
+            "severity": "warning",
+            "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h42m12s695",
+              "vlcsnap-2025-02-26-20h42m24s605"
+            ]
+          }
+        ],
+        "duplicate_groups": [
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h31m51s717",
+              "vlcsnap-2025-02-26-20h31m54s793"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m17s640",
+              "vlcsnap-2025-02-26-20h32m21s935"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m19s876",
+              "vlcsnap-2025-02-26-20h32m24s691"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m47s212",
+              "vlcsnap-2025-02-26-20h35m10s274",
+              "vlcsnap-2025-02-26-20h35m11s448"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h32m55s236",
+              "vlcsnap-2025-02-26-20h32m58s106"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h33m02s336",
+              "vlcsnap-2025-02-26-20h33m04s400"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h33m21s359",
+              "vlcsnap-2025-02-26-20h33m23s476"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h33m55s986",
+              "vlcsnap-2025-02-26-20h33m59s062",
+              "vlcsnap-2025-02-26-20h34m00s633",
+              "vlcsnap-2025-02-26-20h34m02s702"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h34m17s883",
+              "vlcsnap-2025-02-26-20h34m19s554",
+              "vlcsnap-2025-02-26-20h34m21s541",
+              "vlcsnap-2025-02-26-20h34m22s994"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h34m26s807",
+              "vlcsnap-2025-02-26-20h34m28s085"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h34m50s947",
+              "vlcsnap-2025-02-26-20h34m52s238"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h35m20s918",
+              "vlcsnap-2025-02-26-20h35m22s372",
+              "vlcsnap-2025-02-26-20h35m23s844",
+              "vlcsnap-2025-02-26-20h41m05s748"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h36m07s853",
+              "vlcsnap-2025-02-26-20h36m09s289",
+              "vlcsnap-2025-02-26-20h42m00s262"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h36m18s101",
+              "vlcsnap-2025-02-26-20h36m19s818",
+              "vlcsnap-2025-02-26-20h36m21s506"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h36m25s381",
+              "vlcsnap-2025-02-26-20h36m26s812"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h37m01s800",
+              "vlcsnap-2025-02-26-20h37m03s369"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h38m01s129",
+              "vlcsnap-2025-02-26-20h38m02s518"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h39m57s724",
+              "vlcsnap-2025-02-26-20h40m04s974"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h40m24s413",
+              "vlcsnap-2025-02-26-20h40m48s337"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          },
+          {
+            "kind": "near_duplicate",
+            "image_ids": [
+              "vlcsnap-2025-02-26-20h42m12s695",
+              "vlcsnap-2025-02-26-20h42m24s605"
+            ],
+            "session_ids": [
+              "session_2025-02-26_test"
+            ],
+            "hamming_distance": null
+          }
+        ],
+        "methods": [
+          "session_boundary_check",
+          "sha256_exact_duplicate_check",
+          "dct_perceptual_hash_near_duplicate_check",
+          "reference_session_overlap_check"
+        ]
+      }
+    },
+    {
+      "gate": "annotation_reliability",
+      "status": "PASS",
+      "detail": "Annotation policy, version, independent A/B review and adjudication recorded.",
+      "evidence": {
+        "annotation_version": "1.0.0",
+        "policy_recorded": true,
+        "annotator_a": true,
+        "annotator_b": true,
+        "adjudication": true,
+        "quality_control": {
+          "annotator_a": "reviewer_primary",
+          "annotator_b": "reviewer_secondary",
+          "adjudication": "lead_adjudicator"
+        }
+      }
+    },
+    {
+      "gate": "reproducibility",
+      "status": "PASS",
+      "detail": "Checkpoint, configuration, dataset manifest hash and environment recorded.",
+      "evidence": {
+        "checkpoint_sha256": "9AF95669C142600440968D9ACDEDE321B6871B38CB680E5CC24FF4F53BE10824",
+        "checkpoint_bytes": 19163674,
+        "detection_config_sha256": "22371AE8C1DA3CBA77E40EE096337915D16C0CFDDB9E7E2AF9213F4BE1B18344",
+        "severity_config_sha256": "D11AA0F73511E4EEF4B49869D2D009F5F06048801A1B03A64ED5CDB407CDF473",
+        "dataset_sha256": "2F8DBFC9A3610CAD04FD7C214314133036DB53959EDDDB35B073599BA278D71B",
+        "dataset_version": "1.0.0",
+        "annotation_version": "1.0.0",
+        "environment": {
+          "python": "3.12.10",
+          "platform": "Windows-11-10.0.26300-SP0",
+          "generated_utc": "2026-11-27T20:44:57.643473+00:00",
+          "torch": "2.13.0+cu130",
+          "ultralytics": "8.4.163",
+          "cv2": "4.14.0",
+          "numpy": "2.5.3",
+          "cuda_available": true,
+          "cuda_device": "NVIDIA GeForce RTX 5050 Laptop GPU"
+        },
+        "mutation_detected": false
+      }
+    },
+    {
+      "gate": "metric_completeness",
+      "status": "PASS",
+      "detail": "Overall and per-class AP, sample counts, operational metrics and session-clustered uncertainty reported.",
+      "evidence": {
+        "map50": 0.1648710609784339,
+        "map50_95": 0.057803467341032956,
+        "per_class_ground_truth_counts": {
+          "pothole": 98,
+          "crack": 292
+        },
+        "insufficient_classes": [],
+        "minimum_class_samples": 30,
+        "coverage": {
+          "images_total": 216,
+          "images_inferred": 216,
+          "images_failed": 0,
+          "evaluated_images": 216,
+          "coverage_fraction": 1.0
+        }
+      }
+    },
+    {
+      "gate": "production_parity",
+      "status": "CONDITIONAL",
+      "detail": "Stage B structural parity verified, but Stage A did not produce comparable AP: not run.",
+      "evidence": {
+        "stage_a": {
+          "ran": false,
+          "metrics": {},
+          "per_class_ap50": {},
+          "caveat": "Stage A was not requested.",
+          "error": "not run",
+          "command": {}
+        },
+        "stage_b": {
+          "ran": true,
+          "images_inferred": 216,
+          "images_failed": 0,
+          "failed_image_ids": [],
+          "failed_reasons": {},
+          "prediction_count": 504,
+          "images_with_predictions": 182,
+          "unsupported_detections_excluded": 0,
+          "below_threshold_detections": 0,
+          "invalid_detections": 0,
+          "total_detections": 504,
+          "coordinate_mode": "bbox_norm_original_image",
+          "inference_ms": 16383.322,
+          "caveat": [
+            "Stage B uses the production pipeline and its normalized original-image boxes. Unsupported classes are excluded and disclosed; they are never counted as trained hazards.",
+            "Raw per-frame predictions are evaluated; within-image aggregator de-duplication is not applied to detector accuracy metrics."
+          ]
+        },
+        "coordinate_mode": "bbox_norm_original_image",
+        "threshold": 0.25,
+        "unsupported_classes": [
+          "manhole",
+          "damaged_patch",
+          "waterlogging",
+          "uneven_surface",
+          "speed_bump"
+        ]
+      }
+    },
+    {
+      "gate": "decision_impact",
+      "status": "NOT_ASSESSED",
+      "detail": "Ground-truth route replay was not run.",
+      "evidence": {}
+    },
+    {
+      "gate": "safety_honesty",
+      "status": "PASS",
+      "detail": "Report is evidence-scoped. No claim of safety, production accuracy, or deployment readiness is made; a PASS would cover Phase 42 requirements only.",
+      "evidence": {
+        "harness_only": false
+      }
+    }
+  ],
+  "preflight": {
+    "config": {
+      "detection_config_path": "D:\\COde\\Major project\\Saferoute-AI-Project\\config\\detection.yaml",
+      "severity_config_path": "D:\\COde\\Major project\\Saferoute-AI-Project\\config\\hazard_severity.yaml",
+      "detection_config_sha256": "22371AE8C1DA3CBA77E40EE096337915D16C0CFDDB9E7E2AF9213F4BE1B18344",
+      "severity_config_sha256": "D11AA0F73511E4EEF4B49869D2D009F5F06048801A1B03A64ED5CDB407CDF473",
+      "model_version": "saferoute-yolo11-v2",
+      "checkpoint": "D:\\COde\\Major project\\Saferoute-AI-Project\\models\\training\\saferoute-yolo11-v2\\weights\\best.pt",
+      "checkpoint_rel": "models/training/saferoute-yolo11-v2/weights/best.pt",
+      "imgsz": 640,
+      "conf": 0.25,
+      "iou": 0.45,
+      "max_det": 300,
+      "supported_classes": {
+        "0": "pothole",
+        "1": "crack"
+      },
+      "unsupported_classes": [
+        "manhole",
+        "damaged_patch",
+        "waterlogging",
+        "uneven_surface",
+        "speed_bump"
+      ],
+      "severity_confidence_threshold": 0.25
+    },
+    "checkpoint": {
+      "path": "D:\\COde\\Major project\\Saferoute-AI-Project\\models\\training\\saferoute-yolo11-v2\\weights\\best.pt",
+      "exists": true,
+      "sha256": "9AF95669C142600440968D9ACDEDE321B6871B38CB680E5CC24FF4F53BE10824",
+      "size_bytes": 19163674,
+      "marker_path": null,
+      "marker_status": null,
+      "is_smoke_substitute": false
+    },
+    "harness_only": false,
+    "warnings": [],
+    "environment": {
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "generated_utc": "2026-11-27T20:44:57.643473+00:00",
+      "torch": "2.13.0+cu130",
+      "ultralytics": "8.4.163",
+      "cv2": "4.14.0",
+      "numpy": "2.5.3",
+      "cuda_available": true,
+      "cuda_device": "NVIDIA GeForce RTX 5050 Laptop GPU"
+    }
+  },
+  "dataset": {
+    "dataset_yaml": "D:\\COde\\Major project\\Saferoute-AI-Project\\data\\independent\\dataset.yaml",
+    "dataset_root": "D:\\COde\\Major project\\Saferoute-AI-Project\\data\\independent",
+    "split": "test",
+    "dataset_version": "1.0.0",
+    "annotation_version": "1.0.0",
+    "dataset_sha256": "2F8DBFC9A3610CAD04FD7C214314133036DB53959EDDDB35B073599BA278D71B",
+    "image_sha256": "BC4F27F4E98531C6F05EC2E40D04BDF7CAD54BB0A79E21B090FDE39547CAB0EF",
+    "label_sha256": "2CCCBD839DD345C2F2AD51A110326831E2A12EF59BAD10DBB48F37A973EF5A6C",
+    "image_count": 216,
+    "positive_image_count": 170,
+    "negative_image_count": 46,
+    "ground_truth_count": 390,
+    "class_counts": {
+      "pothole": 98,
+      "crack": 292
+    },
+    "class_names": {
+      "0": "pothole",
+      "1": "crack"
+    },
+    "session_count": 1,
+    "missing_session_count": 0,
+    "condition_counts": {
+      "daylight_dry": 216
+    },
+    "total_distance_km": null,
+    "provenance": {
+      "source": "dashcam_2025-02-26_unseen",
+      "licence": "CC-BY-4.0"
+    },
+    "annotation": {
+      "policy": "docs/datasets/ANNOTATION_SPEC_V1.md",
+      "version": "1.0.0"
+    },
+    "quality_control": {
+      "annotator_a": "reviewer_primary",
+      "annotator_b": "reviewer_secondary",
+      "adjudication": "lead_adjudicator"
+    },
+    "warnings": [
+      "Manifest loaded from data\\independent\\manifests\\independent_manifest.json"
+    ]
+  },
+  "leakage": {
+    "checked_images": 216,
+    "checked_reference_images": 0,
+    "session_count": 1,
+    "is_clean": true,
+    "error_count": 0,
+    "warning_count": 20,
+    "issues": [
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h31m51s717",
+          "vlcsnap-2025-02-26-20h31m54s793"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m17s640",
+          "vlcsnap-2025-02-26-20h32m21s935"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m19s876",
+          "vlcsnap-2025-02-26-20h32m24s691"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 3 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m47s212",
+          "vlcsnap-2025-02-26-20h35m10s274",
+          "vlcsnap-2025-02-26-20h35m11s448"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m55s236",
+          "vlcsnap-2025-02-26-20h32m58s106"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h33m02s336",
+          "vlcsnap-2025-02-26-20h33m04s400"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h33m21s359",
+          "vlcsnap-2025-02-26-20h33m23s476"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 4 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h33m55s986",
+          "vlcsnap-2025-02-26-20h33m59s062",
+          "vlcsnap-2025-02-26-20h34m00s633",
+          "vlcsnap-2025-02-26-20h34m02s702"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 4 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h34m17s883",
+          "vlcsnap-2025-02-26-20h34m19s554",
+          "vlcsnap-2025-02-26-20h34m21s541",
+          "vlcsnap-2025-02-26-20h34m22s994"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h34m26s807",
+          "vlcsnap-2025-02-26-20h34m28s085"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h34m50s947",
+          "vlcsnap-2025-02-26-20h34m52s238"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 4 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h35m20s918",
+          "vlcsnap-2025-02-26-20h35m22s372",
+          "vlcsnap-2025-02-26-20h35m23s844",
+          "vlcsnap-2025-02-26-20h41m05s748"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 3 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h36m07s853",
+          "vlcsnap-2025-02-26-20h36m09s289",
+          "vlcsnap-2025-02-26-20h42m00s262"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 3 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h36m18s101",
+          "vlcsnap-2025-02-26-20h36m19s818",
+          "vlcsnap-2025-02-26-20h36m21s506"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h36m25s381",
+          "vlcsnap-2025-02-26-20h36m26s812"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h37m01s800",
+          "vlcsnap-2025-02-26-20h37m03s369"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h38m01s129",
+          "vlcsnap-2025-02-26-20h38m02s518"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h39m57s724",
+          "vlcsnap-2025-02-26-20h40m04s974"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h40m24s413",
+          "vlcsnap-2025-02-26-20h40m48s337"
+        ]
+      },
+      {
+        "kind": "near_duplicate_within_session",
+        "severity": "warning",
+        "detail": "near_duplicate group of 2 images within one session; repeated frames are not independent observations.",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h42m12s695",
+          "vlcsnap-2025-02-26-20h42m24s605"
+        ]
+      }
+    ],
+    "duplicate_groups": [
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h31m51s717",
+          "vlcsnap-2025-02-26-20h31m54s793"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m17s640",
+          "vlcsnap-2025-02-26-20h32m21s935"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m19s876",
+          "vlcsnap-2025-02-26-20h32m24s691"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m47s212",
+          "vlcsnap-2025-02-26-20h35m10s274",
+          "vlcsnap-2025-02-26-20h35m11s448"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h32m55s236",
+          "vlcsnap-2025-02-26-20h32m58s106"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h33m02s336",
+          "vlcsnap-2025-02-26-20h33m04s400"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h33m21s359",
+          "vlcsnap-2025-02-26-20h33m23s476"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h33m55s986",
+          "vlcsnap-2025-02-26-20h33m59s062",
+          "vlcsnap-2025-02-26-20h34m00s633",
+          "vlcsnap-2025-02-26-20h34m02s702"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h34m17s883",
+          "vlcsnap-2025-02-26-20h34m19s554",
+          "vlcsnap-2025-02-26-20h34m21s541",
+          "vlcsnap-2025-02-26-20h34m22s994"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h34m26s807",
+          "vlcsnap-2025-02-26-20h34m28s085"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h34m50s947",
+          "vlcsnap-2025-02-26-20h34m52s238"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h35m20s918",
+          "vlcsnap-2025-02-26-20h35m22s372",
+          "vlcsnap-2025-02-26-20h35m23s844",
+          "vlcsnap-2025-02-26-20h41m05s748"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h36m07s853",
+          "vlcsnap-2025-02-26-20h36m09s289",
+          "vlcsnap-2025-02-26-20h42m00s262"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h36m18s101",
+          "vlcsnap-2025-02-26-20h36m19s818",
+          "vlcsnap-2025-02-26-20h36m21s506"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h36m25s381",
+          "vlcsnap-2025-02-26-20h36m26s812"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h37m01s800",
+          "vlcsnap-2025-02-26-20h37m03s369"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h38m01s129",
+          "vlcsnap-2025-02-26-20h38m02s518"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h39m57s724",
+          "vlcsnap-2025-02-26-20h40m04s974"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h40m24s413",
+          "vlcsnap-2025-02-26-20h40m48s337"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      },
+      {
+        "kind": "near_duplicate",
+        "image_ids": [
+          "vlcsnap-2025-02-26-20h42m12s695",
+          "vlcsnap-2025-02-26-20h42m24s605"
+        ],
+        "session_ids": [
+          "session_2025-02-26_test"
+        ],
+        "hamming_distance": null
+      }
+    ],
+    "methods": [
+      "session_boundary_check",
+      "sha256_exact_duplicate_check",
+      "dct_perceptual_hash_near_duplicate_check",
+      "reference_session_overlap_check"
+    ]
+  },
+  "stage_a": {
+    "ran": false,
+    "metrics": {},
+    "per_class_ap50": {},
+    "caveat": "Stage A was not requested.",
+    "error": "not run",
+    "command": {}
+  },
+  "stage_b": {
+    "ran": true,
+    "images_inferred": 216,
+    "images_failed": 0,
+    "failed_image_ids": [],
+    "failed_reasons": {},
+    "prediction_count": 504,
+    "images_with_predictions": 182,
+    "unsupported_detections_excluded": 0,
+    "below_threshold_detections": 0,
+    "invalid_detections": 0,
+    "total_detections": 504,
+    "coordinate_mode": "bbox_norm_original_image",
+    "inference_ms": 16383.322,
+    "caveat": [
+      "Stage B uses the production pipeline and its normalized original-image boxes. Unsupported classes are excluded and disclosed; they are never counted as trained hazards.",
+      "Raw per-frame predictions are evaluated; within-image aggregator de-duplication is not applied to detector accuracy metrics."
+    ]
+  },
+  "metrics": {
+    "stage_a": {
+      "ran": false,
+      "metrics": {},
+      "per_class_ap50": {},
+      "caveat": "Stage A was not requested.",
+      "error": "not run",
+      "command": {}
+    },
+    "stage_b": {
+      "ran": true,
+      "images_inferred": 216,
+      "images_failed": 0,
+      "failed_image_ids": [],
+      "failed_reasons": {},
+      "prediction_count": 504,
+      "images_with_predictions": 182,
+      "unsupported_detections_excluded": 0,
+      "below_threshold_detections": 0,
+      "invalid_detections": 0,
+      "total_detections": 504,
+      "coordinate_mode": "bbox_norm_original_image",
+      "inference_ms": 16383.322,
+      "caveat": [
+        "Stage B uses the production pipeline and its normalized original-image boxes. Unsupported classes are excluded and disclosed; they are never counted as trained hazards.",
+        "Raw per-frame predictions are evaluated; within-image aggregator de-duplication is not applied to detector accuracy metrics."
+      ]
+    },
+    "ap": {
+      "per_class": {
+        "pothole": {
+          "class_name": "pothole",
+          "ground_truth_count": 98,
+          "prediction_count": 130,
+          "ap50": 0.19173837355416698,
+          "ap50_95": 0.07657253687660706,
+          "ap_by_iou": {
+            "0.50": 0.19173837355416698,
+            "0.55": 0.16142703967063887,
+            "0.60": 0.14554525090187215,
+            "0.65": 0.1049241778867708,
+            "0.70": 0.06914221999358516,
+            "0.75": 0.0426817416409864,
+            "0.80": 0.024371667936024372,
+            "0.85": 0.024371667936024372,
+            "0.90": 0.0015232292460015233,
+            "0.95": 0.0
+          },
+          "status": "ok"
+        },
+        "crack": {
+          "class_name": "crack",
+          "ground_truth_count": 292,
+          "prediction_count": 374,
+          "ap50": 0.13800374840270083,
+          "ap50_95": 0.03903439780545885,
+          "ap_by_iou": {
+            "0.50": 0.13800374840270083,
+            "0.55": 0.10440354818276683,
+            "0.60": 0.06598166846909896,
+            "0.65": 0.04172867359283589,
+            "0.70": 0.023455051967753136,
+            "0.75": 0.010232825557828102,
+            "0.80": 0.0050698530391537515,
+            "0.85": 0.0011492220650636492,
+            "0.90": 0.00031938677738741617,
+            "0.95": 0.0
+          },
+          "status": "ok"
+        }
+      },
+      "map50": 0.1648710609784339,
+      "map50_95": 0.057803467341032956,
+      "classes_evaluated": [
+        "pothole",
+        "crack"
+      ],
+      "classes_insufficient": []
+    },
+    "operational": {
+      "overall": {
+        "true_positives": 130,
+        "false_positives": 374,
+        "false_negatives": 260,
+        "ground_truth_count": 390,
+        "predicted_count": 504,
+        "precision": 0.25793650793650796,
+        "recall": 0.3333333333333333,
+        "f1": 0.29082774049217003,
+        "false_positives_per_km": null,
+        "miss_rate": 0.6666666666666666
+      },
+      "per_class": {
+        "pothole": {
+          "true_positives": 39,
+          "false_positives": 91,
+          "false_negatives": 59,
+          "ground_truth_count": 98,
+          "predicted_count": 130,
+          "precision": 0.3,
+          "recall": 0.3979591836734694,
+          "f1": 0.34210526315789475,
+          "false_positives_per_km": null,
+          "miss_rate": 0.6020408163265306,
+          "status": "ok"
+        },
+        "crack": {
+          "true_positives": 91,
+          "false_positives": 283,
+          "false_negatives": 201,
+          "ground_truth_count": 292,
+          "predicted_count": 374,
+          "precision": 0.24331550802139038,
+          "recall": 0.3116438356164384,
+          "f1": 0.27327327327327333,
+          "false_positives_per_km": null,
+          "miss_rate": 0.6883561643835616,
+          "status": "ok"
+        }
+      },
+      "distance_km": null,
+      "iou_threshold": 0.5
+    },
+    "groups": {
+      "daylight_dry": {
+        "image_count": 216,
+        "overall": {
+          "true_positives": 130,
+          "false_positives": 374,
+          "false_negatives": 260,
+          "ground_truth_count": 390,
+          "predicted_count": 504,
+          "precision": 0.25793650793650796,
+          "recall": 0.3333333333333333,
+          "f1": 0.29082774049217003
+        },
+        "per_class": {
+          "pothole": {
+            "true_positives": 39,
+            "false_positives": 91,
+            "false_negatives": 59,
+            "ground_truth_count": 98,
+            "predicted_count": 130,
+            "precision": 0.3,
+            "recall": 0.3979591836734694,
+            "f1": 0.34210526315789475,
+            "ap50": 0.19173837355416698,
+            "status": "ok"
+          },
+          "crack": {
+            "true_positives": 91,
+            "false_positives": 283,
+            "false_negatives": 201,
+            "ground_truth_count": 292,
+            "predicted_count": 374,
+            "precision": 0.24331550802139038,
+            "recall": 0.3116438356164384,
+            "f1": 0.27327327327327333,
+            "ap50": 0.13800374840270083,
+            "status": "ok"
+          }
+        }
+      }
+    },
+    "uncertainty": {
+      "precision": {
+        "pothole": {
+          "count": 130,
+          "successes": 39,
+          "wilson_95": [
+            0.22789251820828765,
+            0.38358810626948486
+          ],
+          "bootstrap": {
+            "estimate": 0.3,
+            "low": null,
+            "high": null,
+            "n_clusters": 1,
+            "n_observations": 130,
+            "n_resamples": 0,
+            "method": "session_clustered_bootstrap",
+            "status": "insufficient_sample"
+          },
+          "status": "ok"
+        },
+        "crack": {
+          "count": 374,
+          "successes": 91,
+          "wilson_95": [
+            0.2025816579133673,
+            0.28926870546585565
+          ],
+          "bootstrap": {
+            "estimate": 0.24331550802139038,
+            "low": null,
+            "high": null,
+            "n_clusters": 1,
+            "n_observations": 374,
+            "n_resamples": 0,
+            "method": "session_clustered_bootstrap",
+            "status": "insufficient_sample"
+          },
+          "status": "ok"
+        }
+      },
+      "recall": {
+        "pothole": {
+          "count": 98,
+          "successes": 39,
+          "wilson_95": [
+            0.3066658517438515,
+            0.4969504727707772
+          ],
+          "bootstrap": {
+            "estimate": 0.3979591836734694,
+            "low": null,
+            "high": null,
+            "n_clusters": 1,
+            "n_observations": 98,
+            "n_resamples": 0,
+            "method": "session_clustered_bootstrap",
+            "status": "insufficient_sample"
+          },
+          "status": "ok"
+        },
+        "crack": {
+          "count": 292,
+          "successes": 91,
+          "wilson_95": [
+            0.2612547897373282,
+            0.36692443693870824
+          ],
+          "bootstrap": {
+            "estimate": 0.3116438356164384,
+            "low": null,
+            "high": null,
+            "n_clusters": 1,
+            "n_observations": 292,
+            "n_resamples": 0,
+            "method": "session_clustered_bootstrap",
+            "status": "insufficient_sample"
+          },
+          "status": "ok"
+        }
+      },
+      "overall": {
+        "precision": {
+          "count": 504,
+          "successes": 130,
+          "wilson_95": [
+            0.2216729639295307,
+            0.2978621276586687
+          ],
+          "bootstrap": {
+            "estimate": 0.25793650793650796,
+            "low": null,
+            "high": null,
+            "n_clusters": 1,
+            "n_observations": 504,
+            "n_resamples": 0,
+            "method": "session_clustered_bootstrap",
+            "status": "insufficient_sample"
+          }
+        },
+        "recall": {
+          "count": 390,
+          "successes": 130,
+          "wilson_95": [
+            0.28837401196895573,
+            0.3815439281349944
+          ],
+          "bootstrap": {
+            "estimate": 0.3333333333333333,
+            "low": null,
+            "high": null,
+            "n_clusters": 1,
+            "n_observations": 390,
+            "n_resamples": 0,
+            "method": "session_clustered_bootstrap",
+            "status": "insufficient_sample"
+          }
+        },
+        "min_class_samples": 30,
+        "method_note": "Bootstrap resamples collection sessions, not frames. Wilson intervals treat boxes/predictions as Bernoulli units; both are reported so the clustering assumption is visible."
+      }
+    },
+    "false_positive_deduplication": {
+      "raw_frame_false_positives": 374,
+      "frame_deduplicated_false_positives": 21,
+      "deduplication_method": "heuristic: same session+class and normalized box centre within 0.15; unknown sessions are never merged",
+      "raw_false_positives_per_km": null,
+      "deduplicated_false_positives_per_km": null,
+      "distance_km": null,
+      "caveat": "Adjacent video frames are not independent road observations. FP/km is reported only when verified distance is present, and the deduplicated count is explicitly heuristic."
+    },
+    "coverage": {
+      "images_total": 216,
+      "images_inferred": 216,
+      "images_failed": 0,
+      "evaluated_images": 216,
+      "coverage_fraction": 1.0
+    }
+  },
+  "route_replay": null,
+  "caveats": [
+    "Stage B uses the production pipeline and its normalized original-image boxes. Unsupported classes are excluded and disclosed; they are never counted as trained hazards.",
+    "Raw per-frame predictions are evaluated; within-image aggregator de-duplication is not applied to detector accuracy metrics.",
+    "Stage A was not requested."
+  ],
+  "safety_note": "Phase 42 evaluates detector evidence reliability. It does not certify SafeRoute AI as safe for public deployment, and its result applies only to the exact checkpoint, configuration and dataset hashes recorded here.",
+  "generated_utc": "2026-11-27T20:45:25.274677+00:00",
+  "artifacts": {
+    "before": {
+      "checkpoint_sha256": "9AF95669C142600440968D9ACDEDE321B6871B38CB680E5CC24FF4F53BE10824",
+      "checkpoint_size_bytes": 19163674,
+      "detection_config_sha256": "22371AE8C1DA3CBA77E40EE096337915D16C0CFDDB9E7E2AF9213F4BE1B18344",
+      "severity_config_sha256": "D11AA0F73511E4EEF4B49869D2D009F5F06048801A1B03A64ED5CDB407CDF473"
+    },
+    "after": {
+      "checkpoint_sha256": "9AF95669C142600440968D9ACDEDE321B6871B38CB680E5CC24FF4F53BE10824",
+      "checkpoint_size_bytes": 19163674,
+      "detection_config_sha256": "22371AE8C1DA3CBA77E40EE096337915D16C0CFDDB9E7E2AF9213F4BE1B18344",
+      "severity_config_sha256": "D11AA0F73511E4EEF4B49869D2D009F5F06048801A1B03A64ED5CDB407CDF473"
+    },
+    "mutation_detected": false,
+    "production_scoring_modified": false,
+    "serving_checkpoint_modified": false
+  }
+}

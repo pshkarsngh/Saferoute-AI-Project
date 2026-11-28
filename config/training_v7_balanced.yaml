@@ -1,0 +1,78 @@
+# SafeRoute AI — Accuracy candidate v7 (Crack-Balanced Fine-Tune, 768px)
+#
+# Target: Surpass all frozen thresholds (F1 > 0.327, P >= 0.300, PotF1 >= 0.353, CrkF1 >= 0.278)
+# Key adjustments vs v6:
+#   1. Initialized from candidate_v6/weights/best.pt (warm-start, pre-converged backbone)
+#   2. cls loss gain: 0.65 (balanced midpoint between v5's 0.50 and v6's 0.80)
+#   3. cls_pw: 1.25 (positive weight on cracks to boost crack recall)
+#   4. box: 7.5, dfl: 1.5
+#   5. imgsz: 768, batch: 8, epochs: 25, lr0: 0.0003, cos_lr: true
+#   6. close_mosaic: 5 (last 5 epochs without mosaic for clean boundaries)
+
+experiment:
+  name: "saferoute-yolo11s-v7-balanced"
+  model_version: "saferoute-yolo11s-v7-balanced"
+  phase_id: "ACCURACY-V7"
+  date_frozen: "2026-11-28"
+
+model:
+  variant: "yolo11s"
+  pretrained_weights: "models/training/_tmp_v6_accurate/candidate_v6/weights/best.pt"
+  licence: "AGPL-3.0 / Enterprise"
+  download_status: "already_present_in_workspace"
+
+dataset:
+  config_path: "data/dataset_clean.yaml"
+  num_classes: 2
+  classes:
+    0: "pothole"
+    1: "crack"
+  unsupported_classes:
+    2: "manhole"
+
+hyperparameters:
+  imgsz: 768
+  batch: 8
+  epochs: 25
+  patience: 15
+  optimizer: "AdamW"
+  lr0: 0.0003
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 2.0
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.05
+  box: 7.5
+  cls: 0.65
+  cls_pw: 1.25
+  dfl: 1.5
+  amp: true
+  seed: 42
+  deterministic: true
+  workers: 0
+  device: 0
+  cos_lr: true
+
+  augmentation:
+    mosaic: 0.8
+    mixup: 0.15
+    copy_paste: 0.10
+    hsv_h: 0.015
+    hsv_s: 0.7
+    hsv_v: 0.4
+    degrees: 5.0
+    translate: 0.1
+    scale: 0.4
+    shear: 2.0
+    perspective: 0.0005
+    fliplr: 0.5
+    flipud: 0.0
+    close_mosaic: 5
+
+paths:
+  project: "models/training/_tmp_v7_balanced"
+  name: "candidate_v7"
+  log_dir: "logs/training/_tmp_v7_balanced"
+  save_period: 5
+  run_record: "reports/accuracy/v7_training_run.json"

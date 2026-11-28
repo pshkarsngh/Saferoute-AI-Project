@@ -1,0 +1,9 @@
+path: .
+train: data/splits_3class/train.txt
+val: data/splits_3class/val.txt
+test: data/splits_3class/test.txt
+
+names:
+  0: pothole
+  1: crack
+  2: manhole

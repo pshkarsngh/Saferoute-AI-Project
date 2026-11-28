@@ -1,0 +1,5 @@
+path: .
+test: data/splits_v2/test.txt
+names:
+  0: pothole
+  1: crack

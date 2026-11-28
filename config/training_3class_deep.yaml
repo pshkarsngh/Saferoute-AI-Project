@@ -1,0 +1,70 @@
+# SafeRoute AI - 3-Class Deep Fine-Tuning Configuration (50 Epochs)
+experiment:
+  name: "saferoute-yolo11s-3class-deep"
+  model_version: "saferoute-yolo11s-3class-deep"
+  phase_id: "3CLASS-FINETUNE"
+  date_frozen: "2026-11-28"
+
+model:
+  variant: "yolo11s"
+  pretrained_weights: "models/training/saferoute-yolo11-v2/weights/best.pt"
+  licence: "AGPL-3.0 / Enterprise"
+  download_status: "already_present_in_workspace"
+
+dataset:
+  config_path: "data/dataset_3class.yaml"
+  num_classes: 3
+  classes:
+    0: "pothole"
+    1: "crack"
+    2: "manhole"
+  unsupported_classes:
+    - damaged_patch
+    - waterlogging
+    - uneven_surface
+    - speed_bump
+
+hyperparameters:
+  imgsz: 768
+  batch: 8
+  epochs: 50
+  patience: 15
+  optimizer: "AdamW"
+  lr0: 0.001
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3.0
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.1
+  box: 7.5
+  cls: 0.5
+  dfl: 1.5
+  amp: true
+  seed: 42
+  deterministic: true
+  workers: 0
+  device: 0
+  cos_lr: true
+
+  augmentation:
+    mosaic: 1.0
+    mixup: 0.15
+    hsv_h: 0.015
+    hsv_s: 0.7
+    hsv_v: 0.4
+    degrees: 10.0
+    translate: 0.1
+    scale: 0.5
+    shear: 2.0
+    perspective: 0.0005
+    fliplr: 0.5
+    flipud: 0.0
+    close_mosaic: 10
+
+paths:
+  project: "models/training/_tmp_3class_deep"
+  name: "candidate_3class_deep"
+  log_dir: "logs/training/_tmp_3class_deep"
+  save_period: 5
+  run_record: "reports/accuracy/3class_deep_training_run.json"

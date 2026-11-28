@@ -1,42 +1,26 @@
-# SafeRoute AI — Detection / Inference Configuration
-# Phase: model hardening (extends PHASE_10 inference module)
-# Follows TRD §7, ARCHITECTURE §4, master_rules.md Rules 4, 5, 6, 14.
-#
-# This config tunes INFERENCE only. It does not change the accepted checkpoint
-# or fabricate classes. Unsupported classes are still reported honestly (Rule 5).
-
+﻿# SafeRoute AI - Detection / Inference Configuration
 metadata:
-  version: "detect-v2"
+  version: "detect-v1"
   model_version: "saferoute-yolo11-v2"
 
-# PHASE_24G: serving checkpoint promoted to v2 (per PHASE_24F recommendation,
-# 601-image unseen micro F1 0.297 -> 0.327 at conf 0.25). Confidence and all
-# other inference settings are intentionally unchanged.
 model:
   checkpoint: "models/training/saferoute-yolo11-v2/weights/best.pt"
 
 inference:
-  imgsz: 640            # inference resolution (higher can help small cracks)
-  # SINGLE CONFIDENCE POLICY (PHASE_22): must equal
-  # config/hazard_severity.yaml -> thresholds.confidence_threshold.
-  # Was 0.15, which made the aggregator (0.25) silently discard detections in
-  # [0.15, 0.25). Both are now 0.25 so no detection is silently dropped.
+  imgsz: 640
   conf: 0.25
-  iou: 0.45             # NMS IoU
+  iou: 0.45
   max_det: 300
-  augment: false        # test-time augmentation (TTA); slower, higher recall
+  augment: false
   batch: 1
-  device: null          # null = auto (cuda if available else cpu)
+  device: null
 
-# Classes the accepted checkpoint actually learned (Rule 5 honesty).
 supported_classes:
   0: pothole
   1: crack
+  2: manhole
 
-# Classes present in the project target set but NOT trained in this checkpoint.
-# Reported as unsupported/unassessed, never fabricated (Rules 5, 9).
 unsupported_classes:
-  - manhole
   - damaged_patch
   - waterlogging
   - uneven_surface

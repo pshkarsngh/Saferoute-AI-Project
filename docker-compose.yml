@@ -1,0 +1,41 @@
+﻿version: '3.8'
+
+services:
+  saferoute-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: saferoute_api
+    restart: unless-stopped
+    environment:
+      - SAFEROUTE_PORT=8000
+      - SAFEROUTE_HOST=0.0.0.0
+      - SAFEROUTE_ROUTING_PROVIDER=multi
+      - SAFEROUTE_FACILITIES_PROVIDER=overpass
+      - SAFEROUTE_IMAGERY_SOURCE=mapillary
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    ports:
+      - "8000:8000"
+    networks:
+      - saferoute-net
+
+  saferoute-proxy:
+    image: nginx:alpine
+    container_name: saferoute_nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - saferoute-backend
+    networks:
+      - saferoute-net
+
+networks:
+  saferoute-net:
+    driver: bridge

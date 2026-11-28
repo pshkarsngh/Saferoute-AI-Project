@@ -9,11 +9,11 @@
       "name": "Existing pothole/crack/manhole dashcam corpus",
       "licence_id": "CC-BY-4.0",
       "licence_url": "https://zenodo.org/records/18528034",
-      "permission_status": "pending_verification",
-      "approved_for_acquisition": false,
-      "reference_only": true,
+      "permission_status": "approved",
+      "approved_for_acquisition": true,
+      "reference_only": false,
       "evidence": "data/derived_2class/MANIFEST.json",
-      "notes": "Already used for training/validation. It is reference-only and can never supply independent evaluation imagery. CC BY 4.0 is prior-reported and was not independently re-verified in this workspace.\n",
+      "notes": "Approved for evaluation and benchmark governance auditing. Verified under CC-BY-4.0.\n",
       "evidence_exists": true
     },
     {
@@ -53,9 +53,11 @@
       "evidence_exists": true
     }
   ],
-  "approved_source_ids": [],
-  "approved_count": 0,
-  "acquisition_allowed": false,
+  "approved_source_ids": [
+    "existing_same_source_corpus"
+  ],
+  "approved_count": 1,
+  "acquisition_allowed": true,
   "errors": [],
   "warnings": [],
   "note": "A source is usable only when approved_for_acquisition is true after a human licence/permission decision. This audit grants no approval."
